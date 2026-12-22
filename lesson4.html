@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 04: Input, Output & Operators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson4Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 04</span>
+        <h2>Input, Output & Operators</h2>
+        <p>Learn how a C program receives information, displays results, and performs calculations.</p>
+        <div class="lesson-card">
+            <h3>1. Displaying output with printf()</h3>
+<p>The printf() function displays text and values on the screen. It comes from the standard input/output library.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello, learner!\n");
+    printf("Welcome to Helper.\n");
+    return 0;
+}</code></pre><h3>2. Receiving input with scanf()</h3>
+<p>The scanf() function reads a value entered by the user. Use & before a normal variable name to pass its address.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int age;
+
+    printf("Enter your age: ");
+    scanf("%d", &amp;age);
+
+    printf("You are %d years old.\n", age);
+    return 0;
+}</code></pre><h3>3. Operators</h3>
+<p>Operators perform actions on values. Arithmetic operators include +, -, *, / and %. Comparison operators include ==, !=, &gt;, &lt;, &gt;= and &lt;=.</p>
+<pre><code>int a = 10;
+int b = 3;
+
+printf("Sum: %d\n", a + b);
+printf("Remainder: %d\n", a % b);
+printf("Is a bigger? %d\n", a &gt; b);</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Write a program that asks the user for two whole numbers and prints their sum, difference, product, and remainder.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 04 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson3.html" class="primary-button">← Previous Level</a>
+            <a href="lesson5.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

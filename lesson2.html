@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 02: Installation & First Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson2Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 02</span>
+        <h2>Installation & Your First Program</h2>
+        <p>Set up your C programming environment and run your first program.</p>
+
+        <div class="lesson-card">
+            <h3>1. What is a Compiler?</h3>
+            <p>A compiler is a program that translates C code into machine code that a computer can execute.</p>
+            <p>We write instructions in C, and the compiler helps the computer understand them.</p>
+
+            <h3>2. Where Can You Write C Programs?</h3>
+            <p>As a beginner, you can start without installing anything by using a free online C compiler in your browser.</p>
+
+            <h3>3. Your First C Program</h3>
+            <p>Copy this program into the online compiler:</p>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello, World!");
+    return 0;
+}</code></pre>
+            <p>Click the Run button. You should see <strong>Hello, World!</strong> on the screen.</p>
+
+            <h3>4. Understand What Happened</h3>
+            <ul class="lesson-list">
+                <li><strong>#include &lt;stdio.h&gt;</strong> — Gives access to input and output functions.</li>
+                <li><strong>int main()</strong> — The starting point of the program.</li>
+                <li><strong>printf()</strong> — Displays text on the screen.</li>
+                <li><strong>return 0;</strong> — Indicates successful program completion.</li>
+            </ul>
+
+            <h3>5. Your Challenge 🎯</h3>
+            <p>Change the program so it displays <strong>Welcome to Helper!</strong> Run the program and check your output.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 02 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson1.html" class="primary-button">← Previous Level</a>
+            <a href="lesson3.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

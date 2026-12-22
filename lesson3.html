@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 03: Variables & Data Types</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson3Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 03</span>
+        <h2>Variables & Data Types</h2>
+        <p>Learn how to store information in a C program.</p>
+
+        <div class="lesson-card">
+            <h3>1. What is a Variable?</h3>
+            <p>A variable is a named place in computer memory where a program can store information. Think of it like a labelled box. The label is the variable name, and the value is what you put inside.</p>
+
+            <h3>2. Creating a Variable</h3>
+            <p>In C, we create a variable by writing its data type followed by its name.</p>
+            <pre><code>int age = 20;</code></pre>
+            <p><strong>int</strong> means the variable stores a whole number. <strong>age</strong> is the variable name. <strong>20</strong> is the value.</p>
+
+            <h3>3. Common Data Types</h3>
+            <ul class="lesson-list">
+                <li><strong>int</strong> — Whole numbers, such as 10 or 25.</li>
+                <li><strong>float</strong> — Decimal numbers, such as 5.8.</li>
+                <li><strong>char</strong> — A single character, such as 'A'.</li>
+                <li><strong>double</strong> — Decimal numbers with more precision.</li>
+            </ul>
+
+            <h3>4. Variables in a C Program</h3>
+            <p>Look at this example:</p>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int age = 20;
+    float height = 5.8;
+    char grade = 'A';
+
+    printf("Age: %d\n", age);
+    printf("Height: %.1f\n", height);
+    printf("Grade: %c\n", grade);
+
+    return 0;
+}</code></pre>
+
+            <p>Here are some useful format symbols:</p>
+            <ul class="lesson-list">
+                <li><strong>%d</strong> — Used for int.</li>
+                <li><strong>%f</strong> — Used for float.</li>
+                <li><strong>%c</strong> — Used for char.</li>
+            </ul>
+
+            <h3>5. Your Practice Challenge 🎯</h3>
+            <p>Open the online C compiler and create three variables:</p>
+            <ul class="lesson-list">
+                <li>Your age using int.</li>
+                <li>Your height using float.</li>
+                <li>Your favourite letter using char.</li>
+            </ul>
+            <p>Print all three values on the screen.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 03 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson2.html" class="primary-button">← Previous Level</a>
+            <a href="lesson4.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

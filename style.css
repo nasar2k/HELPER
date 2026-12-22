@@ -1,0 +1,1079 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #a78bfa;
+    font-size: 45px;
+}
+
+p {
+    color: #cbd5e1;
+    font-size: 20px;
+}
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+.nav-button {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background-color: #7c3aed;
+}
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #cbd5e1;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 9px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #64748b;
+    padding: 16px 28px;
+    border-radius: 9px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Features Section */
+
+.features {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.features-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    width: 250px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+}
+
+.feature-card h3 {
+    color: #a78bfa;
+    font-size: 21px;
+}
+
+.feature-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Roadmap Section */
+
+.roadmap {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.roadmap h2 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.roadmap-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.roadmap-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.roadmap-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: left;
+    transition: 0.3s;
+    min-height: 180px;
+    cursor: default;
+}
+
+.roadmap-card:hover {
+    border-color: #8b5cf6;
+    transform: translateY(-5px);
+}
+
+.roadmap-card span {
+    display: inline-block;
+    color: #c4b5fd;
+    background-color: #312e81;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+
+.roadmap-card h3 {
+    color: white;
+    margin-top: 15px;
+}
+
+.roadmap-card p {
+    color: #cbd5e1;
+}
+
+/* Gamification Section */
+
+.gamification {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.gamification h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.game-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.game-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
+}
+
+.game-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.game-card h3 {
+    color: #a78bfa;
+}
+
+.game-card p {
+    color: #cbd5e1;
+}
+
+/* Footer Section */
+
+.footer {
+    background-color: #111827;
+    border-top: 1px solid #334155;
+    padding: 60px 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.footer-about {
+    max-width: 350px;
+}
+
+.footer-about h2 {
+    color: #a78bfa;
+    font-size: 30px;
+}
+
+.footer-about p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links h3 {
+    color: white;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #a78bfa;
+}
+
+.footer-bottom {
+    border-top: 1px solid #334155;
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .features,
+    .roadmap,
+    .gamification {
+        padding: 50px 20px;
+    }
+
+    .features h2,
+    .roadmap h2,
+    .gamification h2 {
+        font-size: 28px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+
+    .roadmap-container,
+    .game-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+}
+/* Button Hover Effects */
+
+.primary-button,
+.secondary-button,
+.nav-button {
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover,
+.nav-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+}
+
+.secondary-button:hover {
+    background-color: #1e293b;
+    border-color: #a78bfa;
+    transform: translateY(-3px);
+}
+/* Make button links look like buttons */
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Smart Resource Finder */
+
+.resources {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.resources h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.resources-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.resource-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.resource-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    width: 300px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.resource-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.resource-card span {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.resource-card h3 {
+    color: white;
+    margin: 20px 0;
+}
+
+.resource-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.resource-card a {
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resource-card a:hover {
+    color: white;
+}
+/* Recommended Resource Highlight */
+
+.resource-card.recommended {
+    border: 2px solid #8b5cf6;
+    position: relative;
+}
+
+.recommendation-reason {
+    font-size: 14px;
+    color: #a78bfa !important;
+    border-top: 1px solid #475569;
+    padding-top: 15px;
+}
+/* Student Dashboard Design */
+
+.dashboard {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.dashboard h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.dashboard-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.dashboard-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
+}
+
+.dashboard-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+    color: #a78bfa;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.daily-goal {
+    background-color: #1e293b;
+    border: 1px solid #8b5cf6;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 950px;
+    margin: 30px auto 0;
+}
+
+.daily-goal h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.daily-goal p {
+    color: #cbd5e1;
+}
+.nav-button {
+    display: inline-block;
+    text-decoration: none;
+}
+.progress-box {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 950px;
+    margin: 25px auto 0;
+}
+
+.progress-box h3 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 14px;
+    background-color: #334155;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #8b5cf6;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#progress-text {
+    color: white;
+    margin-top: 12px;
+}
+.roadmap-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+/* =================================
+   HELPER - LESSON PAGES
+================================= */
+
+.first-lesson {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.lesson-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    background: #2563eb;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.first-lesson > h2 {
+    font-size: 42px;
+    color: white;
+    margin: 25px 0 15px;
+}
+
+.first-lesson > p {
+    color: #cbd5e1;
+    max-width: 750px;
+    margin: 0 auto 35px;
+    font-size: 17px;
+}
+
+.lesson-card {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 40px;
+    text-align: left;
+    background: linear-gradient(145deg, #1e293b, #172554);
+    border: 1px solid #475569;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.lesson-card h3 {
+    color: #a78bfa;
+    font-size: 23px;
+    margin: 25px 0 15px;
+}
+
+.lesson-card p,
+.lesson-card li {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.lesson-list {
+    max-width: 760px;
+    margin: 12px auto 24px;
+    padding-left: 25px;
+    text-align: left;
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.lesson-card li {
+    margin-bottom: 10px;
+}
+
+.lesson-card pre {
+    background: #020617;
+    color: #86efac;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 20px 0;
+    overflow-x: auto;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.lesson-card code {
+    color: #a5b4fc;
+}
+
+.lesson-card a {
+    display: inline-block;
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.lesson-card a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Quiz Card */
+
+.quiz-card {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 35px;
+    text-align: left;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 18px;
+}
+
+.quiz-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.quiz-card p {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.quiz-card button {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 16px;
+    text-align: left;
+    background: #334155;
+    color: white;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-card button:hover {
+    background: #6d28d9;
+    border-color: #a78bfa;
+    transform: translateX(5px);
+}
+
+#quiz-result {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* Complete Lesson Button & Navigation */
+
+.complete-button {
+    display: block;
+    margin: 25px auto;
+    padding: 16px 30px;
+    background: linear-gradient(135deg, #2563eb, #6366f1);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.complete-button:hover {
+    background-color: #7c3aed;
+}
+
+.complete-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#completion-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.lesson-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.lesson-actions a {
+    padding: 16px 30px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #6366f1);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lesson-actions a:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .first-lesson > h2 {
+        font-size: 30px;
+    }
+
+    .lesson-card,
+    .quiz-card {
+        padding: 22px;
+    }
+}
+
+
+/* =================================
+   HELPER - PROGRESS, BADGES & COPY
+================================= */
+
+.continue-button {
+    margin-top: 18px;
+}
+
+.reset-button {
+    margin-top: 14px;
+    padding: 8px 16px;
+    background: transparent;
+    color: #94a3b8;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reset-button:hover {
+    color: #fca5a5;
+    border-color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+/* Roadmap Completed Badge */
+
+.roadmap-card {
+    position: relative;
+}
+
+.roadmap-card.completed {
+    border-color: #22c55e;
+    background: linear-gradient(145deg, #1e293b, #142a2e);
+}
+
+.roadmap-card.completed:hover {
+    border-color: #4ade80;
+}
+
+.completed-badge {
+    position: absolute;
+    top: 26px;
+    right: 26px;
+    color: #4ade80 !important;
+    background-color: rgba(34, 197, 94, 0.15) !important;
+    border: 1px solid rgba(74, 222, 128, 0.4);
+    font-size: 11px !important;
+    font-weight: bold;
+    padding: 4px 10px !important;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* Real Unlockable Achievements */
+
+.game-card {
+    position: relative;
+    opacity: 0.72;
+}
+
+.game-card.unlocked {
+    opacity: 1;
+    border-color: #22c55e;
+    background: linear-gradient(145deg, #1e293b, #142a2e);
+}
+
+.achievement-status {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: #94a3b8;
+    background: rgba(148, 163, 184, 0.12);
+    border: 1px solid #475569;
+}
+
+.game-card.unlocked .achievement-status {
+    color: #4ade80;
+    background: rgba(34, 197, 94, 0.15);
+    border-color: rgba(74, 222, 128, 0.45);
+}
+
+/* Copy Code Button on Lessons */
+
+.code-block {
+    position: relative;
+    margin: 20px 0;
+}
+
+.code-block pre {
+    margin: 0;
+    padding-right: 90px;
+}
+
+.copy-code-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 12px;
+    background: #1e293b;
+    color: #cbd5e1;
+    border: 1px solid #475569;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.copy-code-btn:hover {
+    color: white;
+    border-color: #8b5cf6;
+    background: #312e81;
+}
+
+.copy-code-btn.copied {
+    color: #4ade80;
+    border-color: #22c55e;
+    background: rgba(34, 197, 94, 0.15);
+}
+
+
+/* Multi-Question Quiz Styles */
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.quiz-header h3 {
+    margin-bottom: 0;
+}
+
+.quiz-score {
+    font-size: 13px;
+    font-weight: bold;
+    color: #c4b5fd;
+    background: #312e81;
+    border: 1px solid #4f46e5;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.quiz-score.complete {
+    color: #4ade80;
+    background: rgba(34, 197, 94, 0.15);
+    border-color: rgba(74, 222, 128, 0.45);
+}
+
+.quiz-question {
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+.quiz-question:first-of-type {
+    padding-top: 0;
+    margin-top: 0;
+    border-top: none;
+}
+
+.quiz-question p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.quiz-feedback {
+    margin-top: 10px !important;
+    margin-bottom: 0 !important;
+    font-size: 15px !important;
+    font-weight: bold;
+    min-height: 22px;
+}
+
+.quiz-card button.correct {
+    background: rgba(34, 197, 94, 0.18);
+    border-color: #22c55e;
+    color: #bbf7d0;
+    transform: none;
+}
+
+.quiz-card button.wrong {
+    background: rgba(239, 68, 68, 0.15);
+    border-color: #ef4444;
+    color: #fecaca;
+}
+
+.quiz-card button:disabled {
+    cursor: default;
+    transform: none;
+}
+
+.quiz-card button:disabled:not(.correct):hover {
+    background: #334155;
+    border-color: #64748b;
+    transform: none;
+}
+
+.quiz-card button.correct:hover {
+    background: rgba(34, 197, 94, 0.18);
+    border-color: #22c55e;
+}
+
+.quiz-summary {
+    margin-top: 22px !important;
+    margin-bottom: 0 !important;
+    padding: 14px 18px;
+    border-radius: 10px;
+    background: rgba(34, 197, 94, 0.14);
+    border: 1px solid rgba(74, 222, 128, 0.4);
+    color: #4ade80 !important;
+    font-size: 16px !important;
+    font-weight: bold;
+    text-align: center;
+}

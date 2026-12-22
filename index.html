@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <a href="#home" class="logo">Helper.</a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#resources">Resources</a>
+    </div>
+
+    <a href="#dashboard" class="nav-button">Get Started</a>
+</nav>
+
+    <section class="hero" id="home">
+
+    <h1>Stop Searching.<br>Start Learning.</h1>
+
+    <p>
+        The right resources. The right roadmap.
+        The motivation to keep going.
+        Everything you need to learn, in one place.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#roadmap" class="primary-button">
+           Start Learning Free
+        </a>
+
+        <a href="#roadmap" class="secondary-button">
+           Explore C Programming
+        </a> 
+    </div>
+    
+</section>
+
+<section class="features" id="features">
+
+    <h2>Everything You Need to Learn Better</h2>
+
+    <p class="features-description">
+        No confusion. No endless searching.
+        Just the right direction to help you grow.
+    </p>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <h3>🗺️ Smart Roadmap</h3>
+            <p>
+                Follow a clear learning path
+                from beginner to confident programmer.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>📚 Best Resources</h3>
+            <p>
+                Discover the best learning resources
+                without wasting hours searching.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🏆 Stay Motivated</h3>
+            <p>
+                Build daily streaks, earn XP
+                and celebrate your progress.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Smart Resource Finder -->
+
+<section class="resources" id="resources">
+
+    <h2>Learn from the Best Resources</h2>
+
+    <p class="resources-description">
+        No endless searching. We've brought useful
+        C programming resources together for you.
+    </p>
+
+    <div class="resource-container">
+
+        <div class="resource-card recommended">
+             <span>⭐ OUR TOP RECOMMENDATION</span>
+            <h3>Programiz C Tutorial</h3>
+            <p>
+                Learn C step by step with simple
+                explanations and examples.
+            </p>
+            
+            <p class="recommendation-reason">
+                Why we recommend it: Its structured tutorials
+                make it easier for absolute beginners to follow.
+            </p>
+
+            <a href="https://www.programiz.com/c-programming"
+               target="_blank">
+                Explore Resource →
+            </a>
+        </div>
+
+        <div class="resource-card">
+            <span>INTERACTIVE LEARNING</span>
+            <h3>Learn-C.org</h3>
+            <p>
+                Practice C programming directly
+                in your browser for free.
+            </p>
+            <a href="https://www.learn-c.org/"
+               target="_blank">
+                Explore Resource →
+            </a>
+        </div>
+
+        <div class="resource-card">
+            <span>VIDEO LEARNING</span>
+            <h3>freeCodeCamp C Course</h3>
+            <p>
+                Learn C through a detailed
+                beginner-friendly video course.
+            </p>
+            <a href="https://www.youtube.com/watch?v=KJgsSFOSQv0"
+               target="_blank">
+                Watch Course →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+<!-- Student Dashboard -->
+
+<section class="dashboard" id="dashboard">
+
+    <h2>Your Learning Dashboard</h2>
+
+    <p class="dashboard-description">
+        Every small step brings you closer to your goals.
+    </p>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">🔥</div>
+            <h3>Learning Streak</h3>
+            <p id="streak-count">0 Days</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">⭐</div>
+            <h3>Total XP</h3>
+            <p id="xp-count">0 XP</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">📚</div>
+            <h3>Lessons Completed</h3>
+            <p id="lessons-count">0 Lessons</p>
+        </div>
+
+    </div>
+
+    <div class="daily-goal">
+        <h3>🎯 Today's Goal</h3>
+        <p id="daily-goal-text">Complete one C Programming lesson today.</p>
+        <a href="lesson1.html" class="primary-button continue-button" id="continue-button">Start Level 01 →</a>
+    </div>
+    <div class="progress-box">
+    <h3>📊 Your Learning Progress</h3>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <p id="progress-text">0% Completed</p>
+    <button type="button" class="reset-button" id="reset-progress-button">Reset Progress</button>
+</div>
+
+</section>
+<!-- Roadmap Section -->
+
+<section class="roadmap" id="roadmap">
+
+    <h2>Your Learning Journey Starts Here</h2>
+
+    <p class="roadmap-description">
+        From absolute beginner to confident C programmer.
+        Follow one clear path.
+    </p>
+
+    <div class="roadmap-container">
+    <a href="lesson1.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 01</span>
+        <h3>Introduction to C</h3>
+        <p>Understand what C is and why we learn it.</p>
+    </a>
+
+<a href="lesson2.html" class="roadmap-card roadmap-link">
+    <span>LEVEL 02</span>
+    <h3>Installation & First Program</h3>
+    <p>Set up your tools and write Hello World.</p>
+</a>
+    <a href="lesson3.html" class="roadmap-card roadmap-link">
+    <span>LEVEL 03</span>
+    <h3>Variables & Data Types</h3>
+    <p>Learn how programs store information.</p>
+</a>
+
+    <a href="lesson4.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 04</span>
+        <h3>Input, Output & Operators</h3>
+        <p>Make programs interact with users.</p>
+    </a>
+
+    <a href="lesson5.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 05</span>
+        <h3>Conditional Statements</h3>
+        <p>Teach your program to make decisions.</p>
+    </a>
+
+    <a href="lesson6.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 06</span>
+        <h3>Loops</h3>
+        <p>Repeat tasks using loops.</p>
+    </a>
+
+    <a href="lesson7.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 07</span>
+        <h3>Functions</h3>
+        <p>Organize code into reusable blocks.</p>
+    </a>
+
+    <a href="lesson8.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 08</span>
+        <h3>Arrays & Strings</h3>
+        <p>Work with collections of data and text.</p>
+    </a>
+
+    <a href="lesson9.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 09</span>
+        <h3>Pointers</h3>
+        <p>Understand memory addresses and pointers.</p>
+    </a>
+
+    <a href="lesson10.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 10</span>
+        <h3>Structures & Unions</h3>
+        <p>Group related information together.</p>
+    </a>
+
+    <a href="lesson11.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 11</span>
+        <h3>Dynamic Memory</h3>
+        <p>Learn to manage memory during execution.</p>
+    </a>
+
+    <a href="lesson12.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 12</span>
+        <h3>File Handling</h3>
+        <p>Read and write information in files.</p>
+    </a>
+
+    <a href="lesson13.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 13</span>
+        <h3>Projects & Challenges</h3>
+        <p>Apply everything you've learned.</p>
+    </a>
+    </div>
+
+</section>
+
+<!-- Gamification Section -->
+
+<section class="gamification">
+
+    <h2>Every Small Step Counts</h2>
+
+    <p class="game-description">
+        Learn every day, earn rewards and celebrate
+        how far you've come.
+    </p>
+
+    <div class="game-container">
+        <div class="game-card" id="ach-first-step">
+            <span class="achievement-status" id="ach-first-step-status">Locked</span>
+            <div class="game-icon">🏆</div>
+            <h3>First Step</h3>
+            <p id="ach-first-step-text">Complete 1 lesson to unlock (0/1).</p>
+        </div>
+
+        <div class="game-card" id="ach-streak-3">
+            <span class="achievement-status" id="ach-streak-3-status">Locked</span>
+            <div class="game-icon">🔥</div>
+            <h3>3 Day Streak</h3>
+            <p id="ach-streak-3-text">Learn 3 days in a row (0/3).</p>
+        </div>
+
+        <div class="game-card" id="ach-xp-250">
+            <span class="achievement-status" id="ach-xp-250-status">Locked</span>
+            <div class="game-icon">⭐</div>
+            <h3>XP Collector</h3>
+            <p id="ach-xp-250-text">Earn 250 XP total (0/250).</p>
+        </div>
+
+        <div class="game-card" id="ach-graduate">
+            <span class="achievement-status" id="ach-graduate-status">Locked</span>
+            <div class="game-icon">🎓</div>
+            <h3>C Graduate</h3>
+            <p id="ach-graduate-text">Complete all 13 lessons (0/13).</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- Footer Section -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Helper.</h2>
+            <p>
+                The right resources. The right roadmap.
+                The motivation to never give up.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="#home">Home</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#resources">Resources</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Learn</h3>
+            <a href="lesson1.html">C Programming</a>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Practice</a>
+            <a href="#dashboard">Dashboard</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Helper. Made for learners, everywhere.</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

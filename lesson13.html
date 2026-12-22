@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 13: Projects & Challenges</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson13Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 13</span>
+        <h2>Projects & Challenges</h2>
+        <p>Bring your C skills together by planning, building, testing, and improving small programs.</p>
+        <div class="lesson-card">
+            <h3>1. Project: Simple Calculator</h3>
+<p>Build a calculator that asks for two numbers and an operator, then performs the selected operation. Check for division by zero.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    double a, b;
+    char op;
+
+    printf("Enter: number operator number: ");
+    scanf("%lf %c %lf", &amp;a, &amp;op, &amp;b);
+
+    switch (op) {
+        case '+': printf("%.2f\n", a + b); break;
+        case '-': printf("%.2f\n", a - b); break;
+        case '*': printf("%.2f\n", a * b); break;
+        case '/':
+            if (b != 0) printf("%.2f\n", a / b);
+            else printf("Cannot divide by zero.\n");
+            break;
+        default: printf("Unknown operator.\n");
+    }
+    return 0;
+}</code></pre><h3>2. Project: Number Guessing Game</h3>
+<p>Generate a secret number and let the player guess it. Give hints that the guess is too high or too low.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int secret = 7;
+    int guess;
+
+    do {
+        printf("Guess the number (1-10): ");
+        scanf("%d", &amp;guess);
+        if (guess &lt; secret) printf("Too low!\n");
+        else if (guess &gt; secret) printf("Too high!\n");
+    } while (guess != secret);
+
+    printf("You got it!\n");
+    return 0;
+}</code></pre><h3>3. Your next steps</h3>
+<p>Improve your projects by splitting work into functions, validating user input, using arrays when useful, and saving results to files. Test normal cases and edge cases.</p>
+<pre><code></code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Choose one project and make it your own. Add at least two improvements, test different inputs, and explain how your program works.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 13 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson12.html" class="primary-button">← Previous Level</a>
+            <a href="index.html#roadmap" class="primary-button">Back to Roadmap</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 09: Pointers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson9Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 09</span>
+        <h2>Pointers</h2>
+        <p>Understand memory addresses and how pointers refer to variables.</p>
+        <div class="lesson-card">
+            <h3>1. What is a pointer?</h3>
+<p>A pointer is a variable that stores the memory address of another variable.</p>
+<pre><code>int age = 20;
+int *ptr = &amp;age;
+
+printf("Age: %d\n", age);
+printf("Address: %p\n", (void *)ptr);</code></pre><h3>2. The address operator &</h3>
+<p>Use & before a variable to get its memory address.</p>
+<pre><code>int number = 42;
+printf("%p\n", (void *)&amp;number);</code></pre><h3>3. The dereference operator *</h3>
+<p>Use * with a valid pointer to access the value stored at the address it points to.</p>
+<pre><code>int number = 42;
+int *ptr = &amp;number;
+
+printf("Value: %d\n", *ptr);</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Create an integer variable, create a pointer that stores its address, and print both the variable value and the value accessed through the pointer. Only dereference pointers that point to valid objects.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 09 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson8.html" class="primary-button">← Previous Level</a>
+            <a href="lesson10.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

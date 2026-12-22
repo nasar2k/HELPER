@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 07: Functions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson7Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 07</span>
+        <h2>Functions</h2>
+        <p>Break a program into smaller reusable blocks called functions.</p>
+        <div class="lesson-card">
+            <h3>1. What is a function?</h3>
+<p>A function is a named block of code that performs a task. It helps make programs easier to read, test, and reuse.</p>
+<pre><code>void greet() {
+    printf("Hello from a function!\n");
+}
+
+int main() {
+    greet();
+    return 0;
+}</code></pre><h3>2. Parameters</h3>
+<p>Parameters allow you to send information into a function.</p>
+<pre><code>void greetUser(char name[]) {
+    printf("Hello, %s!\n", name);
+}
+
+int main() {
+    greetUser("Sam");
+    return 0;
+}</code></pre><h3>3. Return values</h3>
+<p>A function can send a result back using return. The return type should match the value.</p>
+<pre><code>int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int result = add(4, 6);
+    printf("%d\n", result);
+    return 0;
+}</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Create a function named square that accepts an integer and returns its square. Call it from main() and print the result.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 07 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson6.html" class="primary-button">← Previous Level</a>
+            <a href="lesson8.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

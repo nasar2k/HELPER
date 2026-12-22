@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 06: Loops</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson6Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 06</span>
+        <h2>Loops</h2>
+        <p>Repeat instructions without writing the same code again and again.</p>
+        <div class="lesson-card">
+            <h3>1. The for loop</h3>
+<p>A for loop is useful when you know how many times you want to repeat something.</p>
+<pre><code>for (int i = 1; i &lt;= 5; i++) {
+    printf("%d\n", i);
+}</code></pre><h3>2. The while loop</h3>
+<p>A while loop repeats as long as its condition remains true.</p>
+<pre><code>int count = 1;
+
+while (count &lt;= 5) {
+    printf("%d\n", count);
+    count++;
+}</code></pre><h3>3. The do-while loop</h3>
+<p>A do-while loop checks its condition after running the body, so it always runs at least once.</p>
+<pre><code>int choice;
+
+do {
+    printf("Enter 0 to stop: ");
+    scanf("%d", &amp;choice);
+} while (choice != 0);</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Use a for loop to print the multiplication table of a number entered by the user.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 06 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson5.html" class="primary-button">← Previous Level</a>
+            <a href="lesson7.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

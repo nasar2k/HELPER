@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 08: Arrays & Strings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson8Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 08</span>
+        <h2>Arrays & Strings</h2>
+        <p>Store groups of values in arrays and work with text using character arrays.</p>
+        <div class="lesson-card">
+            <h3>1. What is an array?</h3>
+<p>An array stores multiple values of the same type under one name. Its first position has index 0.</p>
+<pre><code>int scores[5] = {80, 75, 90, 85, 95};
+printf("First score: %d\n", scores[0]);
+printf("Third score: %d\n", scores[2]);</code></pre><h3>2. Loop through an array</h3>
+<p>A loop can visit each array element using its index.</p>
+<pre><code>int numbers[4] = {2, 4, 6, 8};
+
+for (int i = 0; i &lt; 4; i++) {
+    printf("%d\n", numbers[i]);
+}</code></pre><h3>3. Strings</h3>
+<p>In C, a string is a character array ending with the special null character \0.</p>
+<pre><code>char name[] = "Helper";
+printf("Hello, %s!\n", name);</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Create an array containing five numbers. Use a loop to calculate and print their total. Then create a character array with your name and print it.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 08 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson7.html" class="primary-button">← Previous Level</a>
+            <a href="lesson9.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 05: Conditional Statements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson5Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+    </nav>
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 05</span>
+        <h2>Conditional Statements</h2>
+        <p>Teach your program to make decisions using if, else if, and else.</p>
+        <div class="lesson-card">
+            <h3>1. The if statement</h3>
+<p>An if statement runs a block of code only when its condition is true.</p>
+<pre><code>int age = 18;
+
+if (age &gt;= 18) {
+    printf("You are an adult.\n");
+}</code></pre><h3>2. if and else</h3>
+<p>Use else to choose what happens when the if condition is false.</p>
+<pre><code>int number = 7;
+
+if (number % 2 == 0) {
+    printf("Even number\n");
+} else {
+    printf("Odd number\n");
+}</code></pre><h3>3. else if</h3>
+<p>Use else if when you need to test several conditions in order.</p>
+<pre><code>int score = 82;
+
+if (score &gt;= 90) {
+    printf("Grade A\n");
+} else if (score &gt;= 75) {
+    printf("Grade B\n");
+} else {
+    printf("Keep practising\n");
+}</code></pre>
+            <h3>Practice Challenge 🎯</h3>
+            <p>Ask the user for a number. Print whether it is positive, negative, or zero.</p>
+            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+        </div>
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Knowledge Check 🧠</h3>
+        </div>
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 05 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+        <div class="lesson-actions">
+            <a href="lesson4.html" class="primary-button">← Previous Level</a>
+            <a href="lesson6.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

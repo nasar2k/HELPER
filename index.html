@@ -3,7 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="description" content="Helper is a free C programming roadmap with 13 beginner-friendly lessons, 39 quizzes, daily streaks, XP tracking, and offline app support.">
+    <meta property="og:title" content="Helper — Free C Programming Roadmap">
+    <meta property="og:description" content="Stop Searching. Start Learning. Follow a clear 13-level C programming roadmap with quizzes, XP, and daily streaks.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nasar2k.github.io/HELPER/">
+    <meta property="og:image" content="https://nasar2k.github.io/HELPER/icon-512.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <title>Helper — Free C Programming Roadmap</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -37,7 +51,10 @@
 
         <a href="#roadmap" class="secondary-button">
            Explore C Programming
-        </a> 
+        </a>
+        <button type="button" class="install-app-button" id="install-app-btn">
+           📲 Install App
+        </button>
     </div>
     
 </section>
@@ -360,6 +377,16 @@
     </div>
 
 </footer>
+
+<div class="install-modal" id="install-modal" hidden>
+    <div class="install-modal-card" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+        <h3 id="install-modal-title">Install Helper as an App 📲</h3>
+        <p><strong>Android (Chrome / Edge):</strong> Tap the <strong>⋮ menu</strong> at the top right, then tap <strong>"Install app"</strong> or <strong>"Add to Home screen"</strong>.</p>
+        <p><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share (↑)</strong> button at the bottom, then tap <strong>"Add to Home Screen"</strong>.</p>
+        <p><strong>PC (Chrome / Edge):</strong> Click the <strong>install icon</strong> on the right side of the address bar.</p>
+        <button type="button" class="primary-button" id="install-modal-close">Got it</button>
+    </div>
+</div>
 
 <script src="script.js"></script>
 

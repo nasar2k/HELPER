@@ -643,6 +643,7 @@ function initPage() {
     updateDashboard();
     addCopyCodeButtons();
     renderQuiz();
+    initPWA();
 
     const resetBtn = document.getElementById("reset-progress-button");
     if (resetBtn && !resetBtn.dataset.bound) {
@@ -659,3 +660,76 @@ function initPage() {
 window.addEventListener("DOMContentLoaded", initPage);
 window.addEventListener("pageshow", initPage);
 window.addEventListener("storage", updateDashboard);
+
+
+/* =================================
+   PWA - INSTALL APP & OFFLINE MODE
+================================= */
+
+let deferredInstallPrompt = null;
+
+function isAppInstalled() {
+    return (
+        (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        window.navigator.standalone === true
+    );
+}
+
+function initPWA() {
+    const installBtn = document.getElementById("install-app-btn");
+    const modal = document.getElementById("install-modal");
+    const closeBtn = document.getElementById("install-modal-close");
+
+    if (installBtn && !installBtn.dataset.bound) {
+        installBtn.dataset.bound = "true";
+
+        if (isAppInstalled()) {
+            installBtn.style.display = "none";
+        }
+
+        installBtn.addEventListener("click", () => {
+            if (deferredInstallPrompt) {
+                deferredInstallPrompt.prompt();
+                deferredInstallPrompt.userChoice.then(choice => {
+                    if (choice && choice.outcome === "accepted") {
+                        installBtn.style.display = "none";
+                    }
+                    deferredInstallPrompt = null;
+                });
+            } else if (modal) {
+                modal.hidden = false;
+            }
+        });
+    }
+
+    if (closeBtn && modal && !closeBtn.dataset.bound) {
+        closeBtn.dataset.bound = "true";
+        closeBtn.addEventListener("click", () => { modal.hidden = true; });
+        modal.addEventListener("click", e => {
+            if (e.target === modal) modal.hidden = true;
+        });
+    }
+
+    window.addEventListener("beforeinstallprompt", e => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        if (installBtn && !isAppInstalled()) {
+            installBtn.style.display = "inline-flex";
+        }
+    });
+
+    window.addEventListener("appinstalled", () => {
+        deferredInstallPrompt = null;
+        if (installBtn) installBtn.style.display = "none";
+        if (modal) modal.hidden = true;
+    });
+
+    if (
+        "serviceWorker" in navigator &&
+        (window.location.protocol === "https:" ||
+            window.location.hostname === "localhost" ||
+            window.location.hostname === "127.0.0.1")
+    ) {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+}

@@ -1,5 +1,5 @@
 // Helper - Service Worker (Offline App Support)
-const CACHE_NAME = "helper-pwa-v1";
+const CACHE_NAME = "helper-pwa-v3";
 const APP_FILES = [
     "./",
     "./index.html",
@@ -21,7 +21,14 @@ const APP_FILES = [
     "./lesson10.html",
     "./lesson11.html",
     "./lesson12.html",
-    "./lesson13.html"
+    "./lesson13.html",
+    "./lesson14.html",
+    "./lesson15.html",
+    "./lesson16.html",
+    "./lesson17.html",
+    "./lesson18.html",
+    "./lesson19.html",
+    "./lesson20.html"
 ];
 
 self.addEventListener("install", event => {

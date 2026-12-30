@@ -15,268 +15,455 @@ const LESSON_KEYS = [
     "lesson10Completed",
     "lesson11Completed",
     "lesson12Completed",
-    "lesson13Completed"
+    "lesson13Completed",
+    "lesson14Completed",
+    "lesson15Completed",
+    "lesson16Completed",
+    "lesson17Completed",
+    "lesson18Completed",
+    "lesson19Completed",
+    "lesson20Completed"
 ];
 
 const LESSON_QUIZZES = {
-    firstLessonCompleted: [
+    "firstLessonCompleted": [
         {
-            q: "Who developed the C programming language?",
-            options: ["A. James Gosling", "B. Dennis Ritchie", "C. Guido van Rossum"],
-            answer: 1,
-            explanation: "Dennis Ritchie developed C in the early 1970s."
+            "q": "Who created the C language?",
+            "options": [
+                "A. Dennis Ritchie",
+                "B. Guido van Rossum",
+                "C. Mark Zuckerberg"
+            ],
+            "answer": 0,
+            "explanation": "Dennis Ritchie created C in the early 1970s."
         },
         {
-            q: "What file extension is used for C source code files?",
-            options: ["A. .c", "B. .py", "C. .html"],
-            answer: 0,
-            explanation: "C source files end with the .c extension."
-        },
-        {
-            q: "Which of these is a common real-world use of C?",
-            options: ["A. Styling web pages", "B. Operating systems & embedded devices", "C. Editing photos"],
-            answer: 1,
-            explanation: "C is widely used for operating systems, embedded systems, and fast tools."
+            "q": "What extension does a C file use?",
+            "options": [
+                "A. .html",
+                "B. .c",
+                "C. .txt"
+            ],
+            "answer": 1,
+            "explanation": "All C source files end with .c."
         }
     ],
-    lesson2Completed: [
+    "lesson2Completed": [
         {
-            q: "What is the main job of a compiler?",
-            options: ["A. Design websites", "B. Translate code into machine code", "C. Create images"],
-            answer: 1,
-            explanation: "A compiler translates C code into machine code that the computer can run."
+            "q": "Where does every C program start running?",
+            "options": [
+                "A. printf()",
+                "B. main()",
+                "C. return 0"
+            ],
+            "answer": 1,
+            "explanation": "Execution always begins inside main()."
         },
         {
-            q: "Which function is the starting point of every C program?",
-            options: ["A. start()", "B. printf()", "C. main()"],
-            answer: 2,
-            explanation: "Execution always begins inside the main() function."
-        },
-        {
-            q: "Why do we write #include <stdio.h> at the top of a program?",
-            options: ["A. To use input and output functions like printf()", "B. To add colors to text", "C. To close the compiler"],
-            answer: 0,
-            explanation: "stdio.h gives us access to standard input and output functions."
+            "q": "Which symbol ends most lines in C?",
+            "options": [
+                "A. Semicolon (;)",
+                "B. Colon (:)",
+                "C. Dot (.)"
+            ],
+            "answer": 0,
+            "explanation": "C uses ; to finish a statement."
         }
     ],
-    lesson3Completed: [
+    "lesson3Completed": [
         {
-            q: "Which data type is commonly used to store a whole number?",
-            options: ["A. float", "B. int", "C. char"],
-            answer: 1,
-            explanation: "int is commonly used for whole numbers."
+            "q": "Which type stores decimal numbers like 5.8?",
+            "options": [
+                "A. int",
+                "B. float",
+                "C. char"
+            ],
+            "answer": 1,
+            "explanation": "float stores decimal (floating-point) numbers."
         },
         {
-            q: "Which format specifier is used with printf() to display a float?",
-            options: ["A. %d", "B. %f", "C. %c"],
-            answer: 1,
-            explanation: "%f is used to print floating-point (decimal) numbers."
-        },
-        {
-            q: "Which value should be stored in a char variable?",
-            options: ["A. 'A'", "B. 25", "C. 5.8"],
-            answer: 0,
-            explanation: "char stores a single character placed inside single quotes."
+            "q": "Which symbol prints an int with printf()?",
+            "options": [
+                "A. %d",
+                "B. %c",
+                "C. %f"
+            ],
+            "answer": 0,
+            "explanation": "%d prints integer (whole number) values."
         }
     ],
-    lesson4Completed: [
+    "lesson4Completed": [
         {
-            q: "Which function is commonly used to read input from the user?",
-            options: ["A. printf()", "B. scanf()", "C. main()"],
-            answer: 1,
-            explanation: "scanf() reads formatted input entered by the user."
+            "q": "Which function reads input from the keyboard?",
+            "options": [
+                "A. printf()",
+                "B. scanf()",
+                "C. main()"
+            ],
+            "answer": 1,
+            "explanation": "scanf() reads user input."
         },
         {
-            q: "What does the % (modulus) operator return in C?",
-            options: ["A. The quotient", "B. The remainder after division", "C. The square root"],
-            answer: 1,
-            explanation: "For example, 10 % 3 evaluates to 1 because the remainder is 1."
-        },
-        {
-            q: "Which symbol is placed before a normal variable name in scanf()?",
-            options: ["A. &", "B. $", "C. #"],
-            answer: 0,
-            explanation: "& passes the variable's memory address so scanf() can store the input."
+            "q": "What must you put before age in scanf(\"%d\", ...)?",
+            "options": [
+                "A. &age",
+                "B. *age",
+                "C. #age"
+            ],
+            "answer": 0,
+            "explanation": "& gives scanf() the address of age."
         }
     ],
-    lesson5Completed: [
+    "lesson5Completed": [
         {
-            q: "Which keyword runs when the if condition is false and no else-if condition matched?",
-            options: ["A. repeat", "B. else", "C. case"],
-            answer: 1,
-            explanation: "else provides the alternative block when preceding conditions are false."
+            "q": "What does 10 % 3 equal in C?",
+            "options": [
+                "A. 3",
+                "B. 1",
+                "C. 0"
+            ],
+            "answer": 1,
+            "explanation": "10 divided by 3 leaves remainder 1."
         },
         {
-            q: "Which operator checks whether two values are equal?",
-            options: ["A. =", "B. ==", "C. !="],
-            answer: 1,
-            explanation: "== compares two values for equality, while = assigns a value."
-        },
-        {
-            q: "Which statement is helpful for checking one variable against many fixed values?",
-            options: ["A. switch", "B. return", "C. include"],
-            answer: 0,
-            explanation: "A switch statement matches a value against multiple case labels."
+            "q": "Which operator checks if two values are equal?",
+            "options": [
+                "A. =",
+                "B. ==",
+                "C. !="
+            ],
+            "answer": 1,
+            "explanation": "== compares values, while = assigns a value."
         }
     ],
-    lesson6Completed: [
+    "lesson6Completed": [
         {
-            q: "Which loop is guaranteed to execute its body at least once?",
-            options: ["A. for", "B. while", "C. do-while"],
-            answer: 2,
-            explanation: "do-while checks its condition after the loop body runs."
+            "q": "When does the else block run?",
+            "options": [
+                "A. Always",
+                "B. When if / else-if conditions are false",
+                "C. Only for numbers"
+            ],
+            "answer": 1,
+            "explanation": "else is the fallback when nothing above matched."
         },
         {
-            q: "Which statement immediately stops and exits a loop?",
-            options: ["A. break", "B. continue", "C. next"],
-            answer: 0,
-            explanation: "break exits the nearest enclosing loop immediately."
-        },
-        {
-            q: "What does the continue statement do inside a loop?",
-            options: ["A. Restarts the entire program", "B. Skips the rest of the current iteration", "C. Deletes the loop counter"],
-            answer: 1,
-            explanation: "continue jumps straight to the next iteration of the loop."
+            "q": "How does C check an if / else-if chain?",
+            "options": [
+                "A. Top to bottom",
+                "B. Bottom to top",
+                "C. Randomly"
+            ],
+            "answer": 0,
+            "explanation": "It stops at the first condition that is true."
         }
     ],
-    lesson7Completed: [
+    "lesson7Completed": [
         {
-            q: "Which keyword sends a value back from a function?",
-            options: ["A. return", "B. break", "C. continue"],
-            answer: 0,
-            explanation: "return sends a value back to the place where the function was called."
+            "q": "Why do we write break; inside switch cases?",
+            "options": [
+                "A. To stop falling into the next case",
+                "B. To restart main()",
+                "C. To print faster"
+            ],
+            "answer": 0,
+            "explanation": "Without break;, execution continues into the following cases."
         },
         {
-            q: "Which return type means a function does not return any value?",
-            options: ["A. int", "B. void", "C. char"],
-            answer: 1,
-            explanation: "void indicates that a function performs an action without returning a value."
-        },
-        {
-            q: "What is a main benefit of using functions in C?",
-            options: ["A. It organizes code into reusable blocks", "B. It removes the need for main()", "C. It prevents using variables"],
-            answer: 0,
-            explanation: "Functions make programs easier to read, test, and reuse."
+            "q": "What symbols make up the ternary operator?",
+            "options": [
+                "A. ? and :",
+                "B. && and ||",
+                "C. + and -"
+            ],
+            "answer": 0,
+            "explanation": "condition ? truePart : falsePart."
         }
     ],
-    lesson8Completed: [
+    "lesson8Completed": [
         {
-            q: "What is the index of the first element in a C array?",
-            options: ["A. 0", "B. 1", "C. -1"],
-            answer: 0,
-            explanation: "C arrays use zero-based indexing, so the first element is at index 0."
+            "q": "What does i++ mean?",
+            "options": [
+                "A. Add 1 to i",
+                "B. Subtract 1 from i",
+                "C. Double i"
+            ],
+            "answer": 0,
+            "explanation": "i++ is shorthand for i = i + 1."
         },
         {
-            q: "In C, what special character marks the end of a string?",
-            options: ["A. '\n'", "B. '\0' (null character)", "C. '.'"],
-            answer: 1,
-            explanation: "Strings in C are character arrays terminated by the null character '\0'."
-        },
-        {
-            q: "For int nums[5], what is the index of the last element?",
-            options: ["A. 4", "B. 5", "C. 6"],
-            answer: 0,
-            explanation: "An array of 5 elements uses indices 0, 1, 2, 3, and 4."
+            "q": "How many times does for(int i = 1; i <= 5; i++) run?",
+            "options": [
+                "A. 4 times",
+                "B. 5 times",
+                "C. 6 times"
+            ],
+            "answer": 1,
+            "explanation": "It runs for i = 1, 2, 3, 4, and 5."
         }
     ],
-    lesson9Completed: [
+    "lesson9Completed": [
         {
-            q: "What does the & operator do when placed before a variable?",
-            options: ["A. Gets its address", "B. Deletes it", "C. Multiplies it"],
-            answer: 0,
-            explanation: "The address-of operator & produces the memory address of a variable."
+            "q": "Which loop always runs at least once?",
+            "options": [
+                "A. for",
+                "B. while",
+                "C. do-while"
+            ],
+            "answer": 2,
+            "explanation": "do-while checks its condition at the end."
         },
         {
-            q: "What does a pointer variable store?",
-            options: ["A. A memory address", "B. A whole program", "C. A file name"],
-            answer: 0,
-            explanation: "Pointers hold the memory address of another variable."
-        },
-        {
-            q: "Which operator accesses the value stored at a pointer's address?",
-            options: ["A. * (dereference)", "B. #", "C. %"],
-            answer: 0,
-            explanation: "Dereferencing with * reads or modifies the value the pointer points to."
+            "q": "What happens if you forget i++ in a while loop?",
+            "options": [
+                "A. Infinite loop",
+                "B. Faster code",
+                "C. Runs once"
+            ],
+            "answer": 0,
+            "explanation": "The condition never becomes false, so it loops forever."
         }
     ],
-    lesson10Completed: [
+    "lesson10Completed": [
         {
-            q: "Which operator accesses a member of a normal structure variable?",
-            options: ["A. . (dot)", "B. &", "C. %"],
-            answer: 0,
-            explanation: "The dot operator accesses a structure member, such as student.id."
+            "q": "Which keyword skips only the current iteration?",
+            "options": [
+                "A. break",
+                "B. continue",
+                "C. stop"
+            ],
+            "answer": 1,
+            "explanation": "continue jumps to the next round of the loop."
         },
         {
-            q: "How is a union different from a struct?",
-            options: ["A. Union members share the same memory location", "B. Unions can only hold int values", "C. Structs cannot hold char arrays"],
-            answer: 0,
-            explanation: "In a union, all members share memory, so only one holds a value at a time."
-        },
-        {
-            q: "Why are structures useful in C?",
-            options: ["A. They group related variables of different types together", "B. They automatically connect to the internet", "C. They replace all loops"],
-            answer: 0,
-            explanation: "A struct lets you bundle related fields like id, name, and marks in one type."
+            "q": "Which keyword exits the loop completely?",
+            "options": [
+                "A. break",
+                "B. continue",
+                "C. else"
+            ],
+            "answer": 0,
+            "explanation": "break ends the loop immediately."
         }
     ],
-    lesson11Completed: [
+    "lesson11Completed": [
         {
-            q: "Which function releases memory allocated dynamically?",
-            options: ["A. printf()", "B. free()", "C. scanf()"],
-            answer: 1,
-            explanation: "free() releases a dynamically allocated memory block."
+            "q": "In a star pattern, what does the outer loop control?",
+            "options": [
+                "A. Number of rows",
+                "B. Font size",
+                "C. Program speed"
+            ],
+            "answer": 0,
+            "explanation": "Outer loop moves down row by row."
         },
         {
-            q: "Which header file provides malloc(), calloc(), and free()?",
-            options: ["A. <stdio.h>", "B. <stdlib.h>", "C. <string.h>"],
-            answer: 1,
-            explanation: "Dynamic memory management functions are declared in <stdlib.h>."
-        },
-        {
-            q: "What should you check right after calling malloc()?",
-            options: ["A. Whether the returned pointer is NULL", "B. Whether the screen is bright", "C. Whether the file extension is .c"],
-            answer: 0,
-            explanation: "malloc() returns NULL if memory allocation fails, so always check before using it."
+            "q": "Why do we write printf(\"\\n\"); after the inner loop?",
+            "options": [
+                "A. To move to the next row",
+                "B. To delete stars",
+                "C. To exit the loop"
+            ],
+            "answer": 0,
+            "explanation": "Each row needs a newline when its stars finish printing."
         }
     ],
-    lesson12Completed: [
+    "lesson12Completed": [
         {
-            q: "Which function opens a file in C?",
-            options: ["A. fopen()", "B. openfile()", "C. file_start()"],
-            answer: 0,
-            explanation: "fopen() opens a file and returns a FILE pointer when successful."
+            "q": "Which keyword sends a value back from a function?",
+            "options": [
+                "A. return",
+                "B. break",
+                "C. void"
+            ],
+            "answer": 0,
+            "explanation": "return outputs a result to the caller."
         },
         {
-            q: "Which mode opens a file for writing (creating or overwriting it)?",
-            options: ["A. \"r\"", "B. \"w\"", "C. \"x\""],
-            answer: 1,
-            explanation: "\"w\" opens a file for writing and creates it if it does not exist."
-        },
-        {
-            q: "Which function should you call when you are done using a file?",
-            options: ["A. fclose()", "B. fend()", "C. fstop()"],
-            answer: 0,
-            explanation: "fclose() saves buffered changes and properly releases the file handle."
+            "q": "Which return type means \"returns nothing\"?",
+            "options": [
+                "A. int",
+                "B. void",
+                "C. float"
+            ],
+            "answer": 1,
+            "explanation": "void functions perform an action without returning data."
         }
     ],
-    lesson13Completed: [
+    "lesson13Completed": [
         {
-            q: "What should you do after writing a program?",
-            options: ["A. Never test it", "B. Compile and test it with different inputs", "C. Delete the source code"],
-            answer: 1,
-            explanation: "Compiling and testing with different inputs helps find errors and edge cases."
+            "q": "What stops a recursive function from running forever?",
+            "options": [
+                "A. Base case",
+                "B. printf()",
+                "C. comment"
+            ],
+            "answer": 0,
+            "explanation": "The base case acts like a stop condition."
         },
         {
-            q: "What is the best way to build a bigger C project?",
-            options: ["A. Break it into small steps and functions", "B. Write everything without testing", "C. Avoid comments forever"],
-            answer: 0,
-            explanation: "Breaking a project into smaller pieces makes it much easier to build and debug."
+            "q": "What does fact(4) return?",
+            "options": [
+                "A. 10",
+                "B. 24",
+                "C. 16"
+            ],
+            "answer": 1,
+            "explanation": "4 × 3 × 2 × 1 = 24."
+        }
+    ],
+    "lesson14Completed": [
+        {
+            "q": "What does a pointer store?",
+            "options": [
+                "A. A memory address",
+                "B. A sentence",
+                "C. A loop"
+            ],
+            "answer": 0,
+            "explanation": "Pointers hold the address of another variable."
         },
         {
-            q: "What is a helpful habit when fixing a bug in your code?",
-            options: ["A. Read compiler warnings and error messages carefully", "B. Guess randomly without running the code", "C. Rename the file repeatedly"],
-            answer: 0,
-            explanation: "Compiler messages usually point right to the line and cause of the problem."
+            "q": "Which symbol gets the value stored at a pointer?",
+            "options": [
+                "A. *",
+                "B. %",
+                "C. #"
+            ],
+            "answer": 0,
+            "explanation": "* dereferences the pointer to read/change the value."
+        }
+    ],
+    "lesson15Completed": [
+        {
+            "q": "What is the index of the FIRST element in a C array?",
+            "options": [
+                "A. 0",
+                "B. 1",
+                "C. -1"
+            ],
+            "answer": 0,
+            "explanation": "Arrays in C are zero-indexed."
+        },
+        {
+            "q": "For int a[4], what is the LAST valid index?",
+            "options": [
+                "A. 3",
+                "B. 4",
+                "C. 5"
+            ],
+            "answer": 0,
+            "explanation": "Valid indices are 0, 1, 2, and 3."
+        }
+    ],
+    "lesson16Completed": [
+        {
+            "q": "In m[2][3], how many total elements are there?",
+            "options": [
+                "A. 5",
+                "B. 6",
+                "C. 9"
+            ],
+            "answer": 1,
+            "explanation": "2 rows × 3 columns = 6 elements."
+        },
+        {
+            "q": "Which element is at m[0][1] in {{1,2},{3,4}}?",
+            "options": [
+                "A. 1",
+                "B. 2",
+                "C. 3"
+            ],
+            "answer": 1,
+            "explanation": "Row 0, column 1 holds 2."
+        }
+    ],
+    "lesson17Completed": [
+        {
+            "q": "Which invisible character marks the end of a C string?",
+            "options": [
+                "A. \\n",
+                "B. \\0",
+                "C. \\t"
+            ],
+            "answer": 1,
+            "explanation": "The null character \\0 ends every C string."
+        },
+        {
+            "q": "What does strcmp(\"hi\", \"hi\") return?",
+            "options": [
+                "A. 0",
+                "B. 1",
+                "C. -1"
+            ],
+            "answer": 0,
+            "explanation": "strcmp returns 0 when both strings match exactly."
+        }
+    ],
+    "lesson18Completed": [
+        {
+            "q": "Which operator accesses fields of a struct variable?",
+            "options": [
+                "A. . (dot)",
+                "B. %",
+                "C. #"
+            ],
+            "answer": 0,
+            "explanation": "Use s1.roll to read the roll field."
+        },
+        {
+            "q": "Why do we use struct instead of an array?",
+            "options": [
+                "A. To mix different data types together",
+                "B. To remove main()",
+                "C. To skip compilation"
+            ],
+            "answer": 0,
+            "explanation": "Structs bundle int, float, char[] etc. into one record."
+        }
+    ],
+    "lesson19Completed": [
+        {
+            "q": "Which mode adds text to the end without deleting old data?",
+            "options": [
+                "A. \"w\"",
+                "B. \"a\"",
+                "C. \"r\""
+            ],
+            "answer": 1,
+            "explanation": "\"a\" opens a file in append mode."
+        },
+        {
+            "q": "Which function closes a file properly?",
+            "options": [
+                "A. fclose()",
+                "B. fstop()",
+                "C. fend()"
+            ],
+            "answer": 0,
+            "explanation": "Always call fclose() to save changes and free the handle."
+        }
+    ],
+    "lesson20Completed": [
+        {
+            "q": "Which function frees dynamically allocated memory?",
+            "options": [
+                "A. free()",
+                "B. delete()",
+                "C. clear()"
+            ],
+            "answer": 0,
+            "explanation": "Always free() memory allocated with malloc/calloc."
+        },
+        {
+            "q": "Which header provides malloc() and free()?",
+            "options": [
+                "A. <stdio.h>",
+                "B. <stdlib.h>",
+                "C. <string.h>"
+            ],
+            "answer": 1,
+            "explanation": "Dynamic memory functions live in <stdlib.h>."
         }
     ]
 };
@@ -382,8 +569,8 @@ function updateAchievements(completedLessons, currentStreak, totalXP) {
         "ach-graduate",
         completedLessons >= LESSON_KEYS.length,
         completedLessons >= LESSON_KEYS.length
-            ? "Congratulations! You finished all 13 levels!"
-            : "Complete all 13 lessons (" + completedLessons + "/" + LESSON_KEYS.length + ")."
+            ? "Congratulations! You finished all 20 levels!"
+            : "Complete all 20 lessons (" + completedLessons + "/" + LESSON_KEYS.length + ")."
     );
 }
 
@@ -445,6 +632,20 @@ function updateDashboard() {
     updateContinueButton(completedLessons);
     updateRoadmapBadges();
     updateAchievements(completedLessons, currentStreak, totalXP);
+
+    const qsStreak = document.getElementById("qs-streak");
+    const qsXp = document.getElementById("qs-xp");
+    const qsLessons = document.getElementById("qs-lessons");
+    if (qsStreak) qsStreak.textContent = "🔥 " + currentStreak + "d";
+    if (qsXp) qsXp.textContent = "⭐ " + totalXP;
+    if (qsLessons) qsLessons.textContent = "📚 " + completedLessons + "/" + LESSON_KEYS.length;
+
+    const heroBtn = document.getElementById("hero-start-btn");
+    const continueBtn = document.getElementById("continue-button");
+    if (heroBtn && continueBtn) {
+        heroBtn.href = continueBtn.href;
+        heroBtn.textContent = continueBtn.textContent;
+    }
 }
 
 function resetProgress() {
@@ -486,7 +687,10 @@ function addCopyCodeButtons() {
     if (!blocks.length) return;
 
     blocks.forEach(pre => {
-        if (pre.parentElement && pre.parentElement.classList.contains("code-block")) {
+        if (
+            (pre.parentElement && pre.parentElement.classList.contains("code-block")) ||
+            (pre.parentElement && pre.parentElement.classList.contains("output-box"))
+        ) {
             return;
         }
 
@@ -644,6 +848,8 @@ function initPage() {
     addCopyCodeButtons();
     renderQuiz();
     initPWA();
+    initAppTabs();
+    initLessonQuickNav();
 
     const resetBtn = document.getElementById("reset-progress-button");
     if (resetBtn && !resetBtn.dataset.bound) {
@@ -731,5 +937,156 @@ function initPWA() {
             window.location.hostname === "127.0.0.1")
     ) {
         navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+}
+
+
+/* =================================
+   COMPACT APP TABS & QUICK NAV
+================================= */
+
+const LESSON_TITLES = [
+    "Level 01: What is C?",
+    "Level 02: First Program (Hello World)",
+    "Level 03: Variables & Data Types",
+    "Level 04: Input & Output (scanf)",
+    "Level 05: Operators & Math",
+    "Level 06: if, else if & else",
+    "Level 07: switch & Ternary",
+    "Level 08: for Loop",
+    "Level 09: while & do-while",
+    "Level 10: break & continue",
+    "Level 11: Star Patterns",
+    "Level 12: Functions",
+    "Level 13: Recursion",
+    "Level 14: Pointers Basics",
+    "Level 15: Arrays (1D)",
+    "Level 16: 2D Arrays (Matrices)",
+    "Level 17: Strings",
+    "Level 18: Structures (struct)",
+    "Level 19: File Handling (FILE *)",
+    "Level 20: Dynamic Memory & Mini Project"
+];
+
+const APP_TAB_SECTIONS = {
+    home: ["#home"],
+    roadmap: ["#roadmap"],
+    dashboard: ["#dashboard", "#achievements"],
+    resources: ["#resources", "#features", ".footer"]
+};
+
+const HASH_TO_TAB = {
+    "#home": "home",
+    "#roadmap": "roadmap",
+    "#dashboard": "dashboard",
+    "#achievements": "dashboard",
+    "#resources": "resources",
+    "#features": "resources"
+};
+
+let currentAppTab = "home";
+
+function isMobileView() {
+    return window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
+}
+
+function applyAppTab(tabName, shouldScrollTop) {
+    if (!document.getElementById("bottom-nav")) return;
+    currentAppTab = APP_TAB_SECTIONS[tabName] ? tabName : "home";
+
+    const mobile = isMobileView();
+    document.body.classList.toggle("app-tabs-active", mobile);
+
+    const allSelectors = Object.values(APP_TAB_SECTIONS).flat();
+    allSelectors.forEach(sel => {
+        const el = document.querySelector(sel);
+        if (!el) return;
+        if (!mobile) {
+            el.classList.remove("tab-hidden");
+        } else {
+            const visible = APP_TAB_SECTIONS[currentAppTab].includes(sel);
+            el.classList.toggle("tab-hidden", !visible);
+        }
+    });
+
+    document.querySelectorAll(".bottom-nav-item").forEach(link => {
+        link.classList.toggle("active", link.dataset.tab === currentAppTab);
+    });
+
+    if (mobile && shouldScrollTop) {
+        window.scrollTo({ top: 0, behavior: "instant" });
+    }
+}
+
+function initAppTabs() {
+    const bottomNav = document.getElementById("bottom-nav");
+    if (!bottomNav || bottomNav.dataset.bound) return;
+    bottomNav.dataset.bound = "true";
+
+    const hasHashTab = Boolean(HASH_TO_TAB[window.location.hash]);
+    const initialTab = HASH_TO_TAB[window.location.hash] || "home";
+    applyAppTab(initialTab, hasHashTab);
+    if (hasHashTab && isMobileView()) {
+        setTimeout(() => window.scrollTo({ top: 0, behavior: "instant" }), 0);
+    }
+
+    // Intercept hash links on the page so mobile switches tabs cleanly
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        const target = HASH_TO_TAB[link.getAttribute("href")];
+        if (!target) return;
+
+        link.addEventListener("click", e => {
+            if (isMobileView()) {
+                e.preventDefault();
+                applyAppTab(target, true);
+                if (history.replaceState) {
+                    history.replaceState(null, "", link.getAttribute("href"));
+                }
+            }
+        });
+    });
+
+    window.addEventListener("hashchange", () => {
+        const nextTab = HASH_TO_TAB[window.location.hash];
+        if (nextTab) applyAppTab(nextTab, true);
+    });
+
+    window.addEventListener("resize", () => {
+        applyAppTab(currentAppTab, false);
+    });
+}
+
+function initLessonQuickNav() {
+    const lessonKey = document.body.dataset.lessonKey;
+    const navbar = document.querySelector(".navbar");
+    if (!lessonKey || !navbar || document.getElementById("lesson-jump-select")) return;
+
+    const currentIdx = LESSON_KEYS.indexOf(lessonKey);
+    if (currentIdx === -1) return;
+
+    const select = document.createElement("select");
+    select.id = "lesson-jump-select";
+    select.className = "lesson-jump-select";
+    select.setAttribute("aria-label", "Jump to lesson");
+
+    LESSON_TITLES.forEach((title, idx) => {
+        const opt = document.createElement("option");
+        opt.value = "lesson" + (idx + 1) + ".html";
+        const done = localStorage.getItem(LESSON_KEYS[idx]) === "true";
+        opt.textContent = (done ? "✓ " : "") + title;
+        if (idx === currentIdx) opt.selected = true;
+        select.appendChild(opt);
+    });
+
+    select.addEventListener("change", () => {
+        window.location.href = select.value;
+    });
+
+    const section = document.querySelector(".first-lesson");
+    if (section) {
+        const wrap = document.createElement("div");
+        wrap.className = "lesson-jump-wrap";
+        wrap.appendChild(select);
+        section.insertBefore(wrap, section.firstChild);
     }
 }

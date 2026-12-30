@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper - Level 06: Loops</title>
+    <title>Helper - Level 06: if, else if &amp; else</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -17,46 +17,60 @@
 <body data-lesson-key="lesson6Completed">
     <nav class="navbar">
         <a href="index.html" class="logo">Helper.</a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
     </nav>
+
     <section class="first-lesson">
-        <span class="lesson-label">LEVEL 06</span>
-        <h2>Loops</h2>
-        <p>Repeat instructions without writing the same code again and again.</p>
+        <span class="lesson-label">LEVEL 06 / 20</span>
+        <h2>if, else if &amp; else</h2>
+        <p>Let your program choose what to do based on a condition.</p>
+
         <div class="lesson-card">
-            <h3>1. The for loop</h3>
-<p>A for loop is useful when you know how many times you want to repeat something.</p>
-<pre><code>for (int i = 1; i &lt;= 5; i++) {
-    printf("%d\n", i);
-}</code></pre><h3>2. The while loop</h3>
-<p>A while loop repeats as long as its condition remains true.</p>
-<pre><code>int count = 1;
+            <div class="lesson-idea">Just like real life: <strong>IF</strong> it rains → take umbrella. <strong>ELSE</strong> → wear sunglasses!</div>
+            <h3>1. Voting Check Example</h3>
+            <pre><code>#include &lt;stdio.h&gt;
 
-while (count &lt;= 5) {
-    printf("%d\n", count);
-    count++;
-}</code></pre><h3>3. The do-while loop</h3>
-<p>A do-while loop checks its condition after running the body, so it always runs at least once.</p>
-<pre><code>int choice;
+int main() {
+    int age = 16;
 
-do {
-    printf("Enter 0 to stop: ");
-    scanf("%d", &amp;choice);
-} while (choice != 0);</code></pre>
-            <h3>Practice Challenge 🎯</h3>
-            <p>Use a for loop to print the multiplication table of a number entered by the user.</p>
-            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+    if (age &gt;= 18) {
+        printf("You can vote!");
+    } else if (age &gt;= 13) {
+        printf("Teenager!");
+    } else {
+        printf("Child!");
+    }
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Teenager!</pre></div>
+            <h3>2. Quick Rules</h3>
+            <ul class="lesson-list">
+                <li>C checks from <strong>top to bottom</strong> and runs the FIRST true block.</li>
+                <li><code>else</code> needs no condition — it catches everything else.</li>
+            </ul>
+            <div class="warn-box"><strong>⚠️ Common Mistake:</strong> Don't put a semicolon right after <code>if (age &gt;= 18);</code> — it breaks the if block!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Write a program that prints <strong>Pass</strong> if marks ≥ 33, else <strong>Fail</strong>.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
         </div>
+
         <div class="quiz-card" id="quiz-container">
-            <h3>Quick Knowledge Check 🧠</h3>
+            <h3>Quick Check 🧠</h3>
         </div>
+
         <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 06 as Complete ✓</button>
         <p id="completion-message" aria-live="polite"></p>
+
         <div class="lesson-actions">
             <a href="lesson5.html" class="primary-button">← Previous Level</a>
             <a href="lesson7.html" class="primary-button">Next Level →</a>
         </div>
     </section>
+
     <script src="script.js"></script>
 </body>
 </html>

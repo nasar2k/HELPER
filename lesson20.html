@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 20: Dynamic Memory &amp; Mini Project</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson20Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 20 / 20</span>
+        <h2>Dynamic Memory &amp; Mini Project</h2>
+        <p>Final level! Allocate memory on demand &amp; build a real C project.</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea"><strong><code>malloc()</code></strong> asks the computer for memory <em>while running</em>. <strong><code>free()</code></strong> gives it back when done!</div>
+            <h3>1. malloc + free (from <stdlib.h>)</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main() {
+    int *arr = malloc(3 * sizeof(int));
+    if (arr == NULL) return 1;
+
+    arr[0] = 10;
+    printf("%d", arr[0]);
+    free(arr);
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>10</pre></div>
+            <h3>2. 🎓 Final Mini Project: Simple Calculator</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    double a, b;
+    char op;
+    scanf("%lf %c %lf", &amp;a, &amp;op, &amp;b);
+
+    switch (op) {
+        case '+': printf("%.1f", a + b); break;
+        case '-': printf("%.1f", a - b); break;
+        case '*': printf("%.1f", a * b); break;
+        case '/': printf("%.1f", b != 0 ? a / b : 0); break;
+    }
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Input: 10 * 5  →  50.0</pre></div>
+            <div class="tip-box"><strong>🎉 You did it!</strong> Finish the quiz and mark Level 20 complete to unlock the <strong>C Graduate</strong> badge!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Upgrade the calculator to ask "Calculate again? (y/n)" using a <code>do-while</code> loop!
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 20 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson19.html" class="primary-button">← Previous Level</a>
+            <a href="index.html#dashboard" class="primary-button">Finish & View Stats 🏆</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

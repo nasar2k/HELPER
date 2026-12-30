@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper - Level 05: Conditional Statements</title>
+    <title>Helper - Level 05: Operators &amp; Math</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -17,52 +17,60 @@
 <body data-lesson-key="lesson5Completed">
     <nav class="navbar">
         <a href="index.html" class="logo">Helper.</a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
     </nav>
+
     <section class="first-lesson">
-        <span class="lesson-label">LEVEL 05</span>
-        <h2>Conditional Statements</h2>
-        <p>Teach your program to make decisions using if, else if, and else.</p>
+        <span class="lesson-label">LEVEL 05 / 20</span>
+        <h2>Operators &amp; Math</h2>
+        <p>Do math, compare values, and combine conditions.</p>
+
         <div class="lesson-card">
-            <h3>1. The if statement</h3>
-<p>An if statement runs a block of code only when its condition is true.</p>
-<pre><code>int age = 18;
+            <div class="lesson-idea">Operators are just <strong>action symbols</strong>: calculate, compare, or check two rules at once.</div>
+            <h3>1. 3 groups to know</h3>
+            <ul class="lesson-list">
+                <li><strong>Math:</strong> <code>+</code> <code>-</code> <code>*</code> <code>/</code> and <code>%</code> (remainder!)</li>
+                <li><strong>Compare:</strong> <code>==</code> (equal), <code>!=</code> (not equal), <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code></li>
+                <li><strong>Logic:</strong> <code>&amp;&amp;</code> (AND), <code>||</code> (OR), <code>!</code> (NOT)</li>
+            </ul>
+            <h3>2. Quick Example</h3>
+            <pre><code>#include &lt;stdio.h&gt;
 
-if (age &gt;= 18) {
-    printf("You are an adult.\n");
-}</code></pre><h3>2. if and else</h3>
-<p>Use else to choose what happens when the if condition is false.</p>
-<pre><code>int number = 7;
-
-if (number % 2 == 0) {
-    printf("Even number\n");
-} else {
-    printf("Odd number\n");
-}</code></pre><h3>3. else if</h3>
-<p>Use else if when you need to test several conditions in order.</p>
-<pre><code>int score = 82;
-
-if (score &gt;= 90) {
-    printf("Grade A\n");
-} else if (score &gt;= 75) {
-    printf("Grade B\n");
-} else {
-    printf("Keep practising\n");
-}</code></pre>
-            <h3>Practice Challenge 🎯</h3>
-            <p>Ask the user for a number. Print whether it is positive, negative, or zero.</p>
-            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+int main() {
+    int a = 10, b = 3;
+    printf("Sum: %d\n", a + b);
+    printf("Div: %d\n", a / b);
+    printf("Rem: %d\n", a % b);
+    printf("a &gt; b: %d\n", a &gt; b);
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Sum: 13
+Div: 3
+Rem: 1
+a &gt; b: 1</pre></div>
+            <div class="tip-box"><strong>💡 Easy Trick:</strong> In C, <code>1</code> means <strong>True</strong> and <code>0</code> means <strong>False</strong>. And <code>10 / 3</code> gives <code>3</code> (drops decimal for ints)!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Check if a number is even using <code>num % 2 == 0</code>.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
         </div>
+
         <div class="quiz-card" id="quiz-container">
-            <h3>Quick Knowledge Check 🧠</h3>
+            <h3>Quick Check 🧠</h3>
         </div>
+
         <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 05 as Complete ✓</button>
         <p id="completion-message" aria-live="polite"></p>
+
         <div class="lesson-actions">
             <a href="lesson4.html" class="primary-button">← Previous Level</a>
             <a href="lesson6.html" class="primary-button">Next Level →</a>
         </div>
     </section>
+
     <script src="script.js"></script>
 </body>
 </html>

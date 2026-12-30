@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 14: Pointers Basics</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson14Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 14 / 20</span>
+        <h2>Pointers Basics</h2>
+        <p>Finally understand pointers without getting confused!</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea">A <strong>pointer</strong> is just a slip of paper with your friend's <strong>home address</strong> written on it.</div>
+            <h3>1. Only 2 symbols to remember</h3>
+            <ul class="lesson-list">
+                <li><code>&amp;x</code> → "address <strong>of</strong> x"</li>
+                <li><code>*ptr</code> → "value <strong>at</strong> that address"</li>
+            </ul>
+            <h3>2. Quick Example</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int age = 20;
+    int *ptr = &amp;age;
+
+    printf("Value: %d\n", age);
+    printf("Via ptr: %d\n", *ptr);
+    printf("Address: %p\n", ptr);
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Value: 20
+Via ptr: 20
+Address: 0x7ffc...</pre></div>
+            <div class="tip-box"><strong>💡 Superpower:</strong> If you change <code>*ptr = 25;</code>, then <code>age</code> also becomes <code>25</code>!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Change <code>*ptr = 99;</code> and print <code>age</code> to see it update!
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 14 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson13.html" class="primary-button">← Previous Level</a>
+            <a href="lesson15.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

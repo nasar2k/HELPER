@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper - Level 11: Dynamic Memory</title>
+    <title>Helper - Level 11: Star Patterns</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -17,59 +17,55 @@
 <body data-lesson-key="lesson11Completed">
     <nav class="navbar">
         <a href="index.html" class="logo">Helper.</a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
     </nav>
+
     <section class="first-lesson">
-        <span class="lesson-label">LEVEL 11</span>
-        <h2>Dynamic Memory</h2>
-        <p>Learn how to request and release memory while a program is running.</p>
+        <span class="lesson-label">LEVEL 11 / 20</span>
+        <h2>Star Patterns</h2>
+        <p>The favorite interview &amp; college exam warmup — made super easy!</p>
+
         <div class="lesson-card">
-            <h3>1. Why dynamic memory?</h3>
-<p>Dynamic memory lets a program request memory while it runs, when the required amount may not be known in advance. The functions are declared in stdlib.h.</p>
-<pre><code>#include &lt;stdio.h&gt;
-#include &lt;stdlib.h&gt;
+            <div class="lesson-idea">Use <strong>2 loops</strong>: outer loop (<code>i</code>) = <strong>rows</strong>, inner loop (<code>j</code>) = <strong>stars in that row</strong>.</div>
+            <h3>1. Right Triangle Pattern</h3>
+            <pre><code>#include &lt;stdio.h&gt;
 
 int main() {
-    int *numbers = malloc(5 * sizeof(int));
-    if (numbers == NULL) {
-        return 1;
+    for (int i = 1; i &lt;= 4; i++) {
+        for (int j = 1; j &lt;= i; j++) {
+            printf("* ");
+        }
+        printf("\n");
     }
-    free(numbers);
     return 0;
-}</code></pre><h3>2. calloc() and realloc()</h3>
-<p>calloc() allocates space for multiple elements and initializes the allocated bytes to zero. realloc() attempts to resize an existing allocation. Always check the result before using it.</p>
-<pre><code>int *values = calloc(5, sizeof(int));
-if (values == NULL) {
-    return 1;
-}
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>*
+* *
+* * *
+* * * *</pre></div>
+            <div class="tip-box"><strong>💡 Secret Rule:</strong> Row 1 prints 1 star, Row 2 prints 2 stars, Row <code>i</code> prints <code>i</code> stars! That's why <code>j &lt;= i</code>.</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Change the outer loop to print an <strong>inverted triangle</strong> (<code>4, 3, 2, 1</code> stars).
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
 
-int *bigger = realloc(values, 10 * sizeof(int));
-if (bigger != NULL) {
-    values = bigger;
-}
-free(values);</code></pre><h3>3. Release memory with free()</h3>
-<p>Every successful allocation should eventually be released with free() when you no longer need it. Do not use a pointer after freeing its allocation.</p>
-<pre><code>int *number = malloc(sizeof(int));
-if (number != NULL) {
-    *number = 25;
-    printf("%d\n", *number);
-    free(number);
-    number = NULL;
-}</code></pre>
-            <h3>Practice Challenge 🎯</h3>
-            <p>Allocate memory for five integers using malloc(). Check whether allocation succeeded, fill the array, print the values, and free the memory.</p>
-            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
-        </div>
         <div class="quiz-card" id="quiz-container">
-            <h3>Quick Knowledge Check 🧠</h3>
+            <h3>Quick Check 🧠</h3>
         </div>
+
         <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 11 as Complete ✓</button>
         <p id="completion-message" aria-live="polite"></p>
+
         <div class="lesson-actions">
             <a href="lesson10.html" class="primary-button">← Previous Level</a>
             <a href="lesson12.html" class="primary-button">Next Level →</a>
         </div>
     </section>
+
     <script src="script.js"></script>
 </body>
 </html>

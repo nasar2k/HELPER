@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 18: Structures (struct)</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson18Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 18 / 20</span>
+        <h2>Structures (struct)</h2>
+        <p>Bundle name, roll number, and marks into ONE custom type.</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea">Arrays hold <em>same</em> types. A <strong><code>struct</code></strong> is like a <strong>Student ID Card</strong> holding mixed details!</div>
+            <h3>1. Student Card Example</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+struct Student {
+    int roll;
+    float marks;
+};
+
+int main() {
+    struct Student s1 = {101, 92.5};
+    printf("Roll: %d, Marks: %.1f", s1.roll, s1.marks);
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Roll: 101, Marks: 92.5</pre></div>
+            <div class="tip-box"><strong>💡 Easy Shortcuts:</strong> Use the <strong>dot (<code>.</code>)</strong> to access fields (<code>s1.roll</code>). Use <code>typedef</code> to give the struct a shorter nickname!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Add a <code>char name[20];</code> field to <code>struct Student</code> and print it too.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 18 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson17.html" class="primary-button">← Previous Level</a>
+            <a href="lesson19.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

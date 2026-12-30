@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper - Level 10: Structures & Unions</title>
+    <title>Helper - Level 10: break &amp; continue</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -17,52 +17,50 @@
 <body data-lesson-key="lesson10Completed">
     <nav class="navbar">
         <a href="index.html" class="logo">Helper.</a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
     </nav>
+
     <section class="first-lesson">
-        <span class="lesson-label">LEVEL 10</span>
-        <h2>Structures & Unions</h2>
-        <p>Group related values together using structures and learn how unions share storage.</p>
+        <span class="lesson-label">LEVEL 10 / 20</span>
+        <h2>break &amp; continue</h2>
+        <p>Two tiny keywords that give you total control inside loops.</p>
+
         <div class="lesson-card">
-            <h3>1. Structures</h3>
-<p>A structure (struct) groups variables that can have different data types.</p>
-<pre><code>struct Student {
-    int id;
-    char grade;
-};
-
-int main() {
-    struct Student s1 = {101, 'A'};
-    printf("%d %c\n", s1.id, s1.grade);
-    return 0;
-}</code></pre><h3>2. Accessing members</h3>
-<p>Use the dot operator (.) to access a member of a structure variable.</p>
-<pre><code>struct Point { int x; int y; };
-struct Point p = {3, 4};
-printf("x=%d, y=%d\n", p.x, p.y);</code></pre><h3>3. Unions</h3>
-<p>A union looks similar to a structure, but its members share the same memory area. Normally, use the member whose value was most recently stored.</p>
-<pre><code>union Value {
-    int whole;
-    float decimal;
-};
-
-union Value v;
-v.whole = 10;
-printf("%d\n", v.whole);</code></pre>
-            <h3>Practice Challenge 🎯</h3>
-            <p>Create a Book structure with a title, an integer page count, and a floating-point price. Create one book and print its details.</p>
-            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+            <div class="lesson-idea"><strong><code>break</code></strong> = exit the game. <strong><code>continue</code></strong> = skip this turn only!</div>
+            <h3>1. break (stops at 3)</h3>
+            <pre><code>for (int i = 1; i &lt;= 5; i++) {
+    if (i == 3) break;
+    printf("%d ", i);
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>1 2</pre></div>
+            <h3>2. continue (skips 3 only)</h3>
+            <pre><code>for (int i = 1; i &lt;= 5; i++) {
+    if (i == 3) continue;
+    printf("%d ", i);
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>1 2 4 5</pre></div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Print numbers <code>1</code> to <code>10</code>, but <strong>skip <code>5</code> and <code>7</code></strong> using <code>continue</code>.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
         </div>
+
         <div class="quiz-card" id="quiz-container">
-            <h3>Quick Knowledge Check 🧠</h3>
+            <h3>Quick Check 🧠</h3>
         </div>
+
         <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 10 as Complete ✓</button>
         <p id="completion-message" aria-live="polite"></p>
+
         <div class="lesson-actions">
             <a href="lesson9.html" class="primary-button">← Previous Level</a>
             <a href="lesson11.html" class="primary-button">Next Level →</a>
         </div>
     </section>
+
     <script src="script.js"></script>
 </body>
 </html>

@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
-    <meta name="description" content="Helper is a free C programming roadmap with 13 beginner-friendly lessons, 39 quizzes, daily streaks, XP tracking, and offline app support.">
+    <meta name="description" content="Helper is a free C programming roadmap with 20 bite-sized lessons, 40 quick quizzes, daily streaks, XP tracking, and offline app support.">
     <meta property="og:title" content="Helper — Free C Programming Roadmap">
-    <meta property="og:description" content="Stop Searching. Start Learning. Follow a clear 13-level C programming roadmap with quizzes, XP, and daily streaks.">
+    <meta property="og:description" content="Stop Searching. Start Learning. Follow a clear 20-level C programming roadmap with quizzes, XP, and daily streaks.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nasar2k.github.io/HELPER/">
     <meta property="og:image" content="https://nasar2k.github.io/HELPER/icon-512.png">
@@ -44,13 +44,28 @@
         Everything you need to learn, in one place.
     </p>
 
+    <div class="quick-stats" id="quick-stats">
+        <div class="quick-stat">
+            <span class="qs-val" id="qs-streak">🔥 0d</span>
+            <span class="qs-lbl">Streak</span>
+        </div>
+        <div class="quick-stat">
+            <span class="qs-val" id="qs-xp">⭐ 0</span>
+            <span class="qs-lbl">XP</span>
+        </div>
+        <div class="quick-stat">
+            <span class="qs-val" id="qs-lessons">📚 0/20</span>
+            <span class="qs-lbl">Done</span>
+        </div>
+    </div>
+
     <div class="hero-buttons">
-        <a href="#roadmap" class="primary-button">
-           Start Learning Free
+        <a href="lesson1.html" class="primary-button" id="hero-start-btn">
+           Start Level 01 →
         </a>
 
         <a href="#roadmap" class="secondary-button">
-           Explore C Programming
+           View All 20 Levels
         </a>
         <button type="button" class="install-app-button" id="install-app-btn">
            📲 Install App
@@ -221,79 +236,122 @@
     <div class="roadmap-container">
     <a href="lesson1.html" class="roadmap-card roadmap-link">
         <span>LEVEL 01</span>
-        <h3>Introduction to C</h3>
-        <p>Understand what C is and why we learn it.</p>
+        <h3>What is C?</h3>
+        <p>Simple intro &amp; how code runs.</p>
     </a>
 
-<a href="lesson2.html" class="roadmap-card roadmap-link">
-    <span>LEVEL 02</span>
-    <h3>Installation & First Program</h3>
-    <p>Set up your tools and write Hello World.</p>
-</a>
+    <a href="lesson2.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 02</span>
+        <h3>First Program (Hello World)</h3>
+        <p>Write &amp; run your first C code.</p>
+    </a>
+
     <a href="lesson3.html" class="roadmap-card roadmap-link">
-    <span>LEVEL 03</span>
-    <h3>Variables & Data Types</h3>
-    <p>Learn how programs store information.</p>
-</a>
+        <span>LEVEL 03</span>
+        <h3>Variables &amp; Data Types</h3>
+        <p>Boxes to store numbers &amp; letters.</p>
+    </a>
 
     <a href="lesson4.html" class="roadmap-card roadmap-link">
         <span>LEVEL 04</span>
-        <h3>Input, Output & Operators</h3>
-        <p>Make programs interact with users.</p>
+        <h3>Input &amp; Output (scanf)</h3>
+        <p>Ask users &amp; read their answers.</p>
     </a>
 
     <a href="lesson5.html" class="roadmap-card roadmap-link">
         <span>LEVEL 05</span>
-        <h3>Conditional Statements</h3>
-        <p>Teach your program to make decisions.</p>
+        <h3>Operators &amp; Math</h3>
+        <p>+, -, *, /, %, comparisons &amp; logic.</p>
     </a>
 
     <a href="lesson6.html" class="roadmap-card roadmap-link">
         <span>LEVEL 06</span>
-        <h3>Loops</h3>
-        <p>Repeat tasks using loops.</p>
+        <h3>if, else if &amp; else</h3>
+        <p>Teach code to make decisions.</p>
     </a>
 
     <a href="lesson7.html" class="roadmap-card roadmap-link">
         <span>LEVEL 07</span>
-        <h3>Functions</h3>
-        <p>Organize code into reusable blocks.</p>
+        <h3>switch &amp; Ternary</h3>
+        <p>Short, clean alternatives to if-else.</p>
     </a>
 
     <a href="lesson8.html" class="roadmap-card roadmap-link">
         <span>LEVEL 08</span>
-        <h3>Arrays & Strings</h3>
-        <p>Work with collections of data and text.</p>
+        <h3>for Loop</h3>
+        <p>Repeat code a fixed number of times.</p>
     </a>
 
     <a href="lesson9.html" class="roadmap-card roadmap-link">
         <span>LEVEL 09</span>
-        <h3>Pointers</h3>
-        <p>Understand memory addresses and pointers.</p>
+        <h3>while &amp; do-while</h3>
+        <p>Loop until a condition turns false.</p>
     </a>
 
     <a href="lesson10.html" class="roadmap-card roadmap-link">
         <span>LEVEL 10</span>
-        <h3>Structures & Unions</h3>
-        <p>Group related information together.</p>
+        <h3>break &amp; continue</h3>
+        <p>Stop a loop or skip one turn.</p>
     </a>
 
     <a href="lesson11.html" class="roadmap-card roadmap-link">
         <span>LEVEL 11</span>
-        <h3>Dynamic Memory</h3>
-        <p>Learn to manage memory during execution.</p>
+        <h3>Star Patterns</h3>
+        <p>Fun nested-loop triangle trick!</p>
     </a>
 
     <a href="lesson12.html" class="roadmap-card roadmap-link">
         <span>LEVEL 12</span>
-        <h3>File Handling</h3>
-        <p>Read and write information in files.</p>
+        <h3>Functions</h3>
+        <p>Reusable mini-machines for code.</p>
     </a>
 
     <a href="lesson13.html" class="roadmap-card roadmap-link">
         <span>LEVEL 13</span>
-        <h3>Projects & Challenges</h3>
-        <p>Apply everything you've learned.</p>
+        <h3>Recursion</h3>
+        <p>A function calling itself!</p>
+    </a>
+
+    <a href="lesson14.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 14</span>
+        <h3>Pointers Basics</h3>
+        <p>Store &amp; visit memory addresses.</p>
+    </a>
+
+    <a href="lesson15.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 15</span>
+        <h3>Arrays (1D)</h3>
+        <p>Store a whole list in one variable.</p>
+    </a>
+
+    <a href="lesson16.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 16</span>
+        <h3>2D Arrays (Matrices)</h3>
+        <p>Grids of rows &amp; columns.</p>
+    </a>
+
+    <a href="lesson17.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 17</span>
+        <h3>Strings</h3>
+        <p>Store words &amp; names in C.</p>
+    </a>
+
+    <a href="lesson18.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 18</span>
+        <h3>Structures (struct)</h3>
+        <p>Group mixed data like an ID card.</p>
+    </a>
+
+    <a href="lesson19.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 19</span>
+        <h3>File Handling (FILE *)</h3>
+        <p>Save &amp; read text files in C.</p>
+    </a>
+
+    <a href="lesson20.html" class="roadmap-card roadmap-link">
+        <span>LEVEL 20</span>
+        <h3>Dynamic Memory &amp; Mini Project</h3>
+        <p>malloc/free + build a Calculator!</p>
     </a>
     </div>
 
@@ -301,7 +359,7 @@
 
 <!-- Gamification Section -->
 
-<section class="gamification">
+<section class="gamification" id="achievements">
 
     <h2>Every Small Step Counts</h2>
 
@@ -336,7 +394,7 @@
             <span class="achievement-status" id="ach-graduate-status">Locked</span>
             <div class="game-icon">🎓</div>
             <h3>C Graduate</h3>
-            <p id="ach-graduate-text">Complete all 13 lessons (0/13).</p>
+            <p id="ach-graduate-text">Complete all 20 lessons (0/20).</p>
         </div>
     </div>
 
@@ -378,6 +436,24 @@
 
 </footer>
 
+<nav class="bottom-nav" id="bottom-nav" aria-label="App navigation">
+    <a href="#home" class="bottom-nav-item active" data-tab="home">
+        <span class="bnav-icon">🏠</span>
+        <span>Home</span>
+    </a>
+    <a href="#roadmap" class="bottom-nav-item" data-tab="roadmap">
+        <span class="bnav-icon">🗺️</span>
+        <span>Learn</span>
+    </a>
+    <a href="#dashboard" class="bottom-nav-item" data-tab="dashboard">
+        <span class="bnav-icon">📊</span>
+        <span>Stats</span>
+    </a>
+    <a href="#resources" class="bottom-nav-item" data-tab="resources">
+        <span class="bnav-icon">📚</span>
+        <span>More</span>
+    </a>
+</nav>
 <div class="install-modal" id="install-modal" hidden>
     <div class="install-modal-card" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
         <h3 id="install-modal-title">Install Helper as an App 📲</h3>

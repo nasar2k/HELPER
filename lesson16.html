@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 16: 2D Arrays (Matrices)</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson16Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 16 / 20</span>
+        <h2>2D Arrays (Matrices)</h2>
+        <p>Think of a spreadsheet or cinema seat grid!</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea">A <strong>2D array</strong> <code>a[rows][cols]</code> is just an <strong>array of rows</strong>.</div>
+            <h3>1. Print a 2×3 Matrix</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int m[2][3] = {
+        {1, 2, 3},
+        {4, 5, 6}
+    };
+
+    for (int i = 0; i &lt; 2; i++) {
+        for (int j = 0; j &lt; 3; j++) {
+            printf("%d ", m[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>1 2 3
+4 5 6</pre></div>
+            <div class="tip-box"><strong>💡 Easy Trick:</strong> First bracket = <strong>row</strong>, second bracket = <strong>column</strong>. So <code>m[1][2]</code> is <code>6</code>!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Create a <code>2×2</code> matrix and print the sum of all 4 elements.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 16 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson15.html" class="primary-button">← Previous Level</a>
+            <a href="lesson17.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1442,3 +1442,576 @@ html, body {
         padding: 14px 20px;
     }
 }
+
+
+/* =================================
+   COMPACT APP LAYOUT & BOTTOM NAV
+================================= */
+
+/* Sticky Top Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 200;
+    background-color: rgba(30, 41, 59, 0.94);
+    backdrop-filter: blur(10px);
+}
+
+/* Quick Stats Strip (mobile Home tab) */
+.quick-stats {
+    display: none;
+}
+
+/* Hidden by default on Desktop */
+.bottom-nav {
+    display: none;
+}
+
+.tab-hidden {
+    display: none !important;
+}
+
+/* Compact Lesson Jump Dropdown */
+.lesson-jump-wrap {
+    margin-bottom: 18px;
+}
+
+.lesson-jump-select {
+    width: 100%;
+    max-width: 360px;
+    padding: 10px 14px;
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+}
+
+.lesson-jump-select:focus {
+    border-color: #8b5cf6;
+}
+
+/* Tighter Desktop Layout (less scrolling on PC too!) */
+@media (min-width: 769px) {
+    .hero {
+        padding: 62px 20px 48px;
+    }
+
+    .features,
+    .resources,
+    .dashboard,
+    .roadmap,
+    .gamification {
+        padding: 52px 32px;
+    }
+
+    .roadmap-container {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1050px;
+        gap: 16px;
+    }
+
+    .roadmap-card {
+        padding: 20px 20px 18px;
+        min-height: 138px;
+    }
+
+    .roadmap-card h3 {
+        font-size: 18px;
+        margin-top: 12px;
+    }
+
+    .roadmap-card p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-top: 6px;
+    }
+
+    .completed-badge {
+        top: 18px;
+        right: 16px;
+        font-size: 10px !important;
+        padding: 3px 8px !important;
+    }
+
+    .game-container {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 1050px;
+        gap: 16px;
+    }
+
+    .game-card {
+        padding: 24px 16px 20px;
+    }
+
+    .game-icon {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .game-card h3 {
+        font-size: 17px;
+    }
+
+    .game-card p {
+        font-size: 14px;
+        line-height: 1.45;
+    }
+
+    .achievement-status {
+        top: 10px;
+        right: 10px;
+        font-size: 10px;
+        padding: 3px 8px;
+    }
+}
+
+/* Mobile App Experience (minimal scrolling!) */
+@media (max-width: 768px) {
+    /* Slim single-row mobile top bar (bottom tab bar replaces nav-links) */
+    body.app-tabs-active .nav-links {
+        display: none;
+    }
+
+    body.app-tabs-active {
+        padding-bottom: calc(74px + env(safe-area-inset-bottom));
+    }
+
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    /* Compact Hero that fits cleanly on ONE phone screen */
+    body.app-tabs-active .hero {
+        padding: 28px 18px 24px;
+    }
+
+    body.app-tabs-active .hero h1 {
+        font-size: 33px;
+        margin-bottom: 12px;
+    }
+
+    body.app-tabs-active .hero p {
+        font-size: 15px;
+        line-height: 1.55;
+        margin-bottom: 20px;
+    }
+
+    /* Compact 3-column Quick Stats Strip on Home */
+    body.app-tabs-active .quick-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        max-width: 340px;
+        margin: 0 auto 22px;
+    }
+
+    .quick-stat {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 12px;
+        padding: 10px 6px;
+    }
+
+    .qs-val {
+        display: block;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        line-height: 1.3;
+    }
+
+    .qs-lbl {
+        display: block;
+        color: #94a3b8;
+        font-size: 11px;
+        margin-top: 2px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+        max-width: 340px;
+    }
+
+    .hero-buttons a,
+    .hero-buttons button {
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+
+    /* Compact section padding on tabs */
+    .features,
+    .resources,
+    .dashboard,
+    .roadmap,
+    .gamification {
+        padding: 24px 14px 20px;
+    }
+
+    .features h2,
+    .resources h2,
+    .dashboard h2,
+    .roadmap h2,
+    .gamification h2 {
+        font-size: 22px;
+        margin-bottom: 6px;
+    }
+
+    .features-description,
+    .resources-description,
+    .dashboard-description,
+    .roadmap-description,
+    .game-description {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    /* Ultra-compact Dashboard (fits almost on 1 phone screen!) */
+    .dashboard-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .dashboard-card {
+        display: block;
+        text-align: center;
+        padding: 12px 6px;
+        border-radius: 12px;
+    }
+
+    .dashboard-icon {
+        font-size: 22px;
+        margin-bottom: 4px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 11px;
+        line-height: 1.25;
+        margin-bottom: 4px;
+        color: #c4b5fd;
+    }
+
+    .dashboard-card p {
+        font-size: 15px;
+        white-space: normal;
+    }
+
+    .daily-goal,
+    .progress-box {
+        padding: 16px 14px;
+        margin-top: 12px;
+        border-radius: 12px;
+    }
+
+    .daily-goal h3,
+    .progress-box h3 {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    .daily-goal p {
+        font-size: 14px;
+    }
+
+    .continue-button {
+        margin-top: 12px;
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .progress-box h3 {
+        margin-bottom: 10px;
+    }
+
+    #progress-text {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    .reset-button {
+        margin-top: 10px;
+        padding: 6px 14px;
+        font-size: 12px;
+    }
+
+    /* Compact 2x2 Achievement Badges on Mobile */
+    .game-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .game-card {
+        padding: 28px 10px 14px;
+        border-radius: 12px;
+    }
+
+    .game-icon {
+        font-size: 26px;
+        margin-bottom: 6px;
+    }
+
+    .game-card h3 {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .game-card p {
+        font-size: 12px;
+        line-height: 1.35;
+    }
+
+    .achievement-status {
+        top: 8px;
+        right: 8px;
+        font-size: 9px;
+        padding: 2px 7px;
+    }
+
+    /* Super-compact Roadmap List Rows (cuts scrolling by 65%!) */
+    .roadmap-container {
+        gap: 10px;
+    }
+
+    .roadmap-card {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        align-items: center;
+        column-gap: 12px;
+        row-gap: 2px;
+        padding: 12px 14px;
+        min-height: auto;
+        border-radius: 12px;
+    }
+
+    .roadmap-card span:first-child {
+        grid-row: 1 / 3;
+        font-size: 11px;
+        padding: 6px 9px;
+        letter-spacing: 0.4px;
+        white-space: nowrap;
+    }
+
+    .roadmap-card h3 {
+        grid-column: 2;
+        font-size: 15px;
+        margin-top: 0;
+        padding-right: 76px;
+        line-height: 1.25;
+    }
+
+    .roadmap-card p {
+        grid-column: 2;
+        font-size: 12.5px;
+        line-height: 1.3;
+        margin: 0;
+    }
+
+    .completed-badge {
+        top: 12px;
+        right: 12px;
+        font-size: 9.5px !important;
+        padding: 2px 7px !important;
+    }
+
+    /* Compact Resources & Features on More tab */
+    .resource-card,
+    .feature-card {
+        padding: 16px 16px;
+        border-radius: 12px;
+    }
+
+    .resource-card h3,
+    .feature-card h3 {
+        font-size: 17px;
+        margin: 8px 0 6px;
+    }
+
+    .resource-card p,
+    .feature-card p {
+        font-size: 13.5px;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+    .recommendation-reason {
+        font-size: 12.5px !important;
+        padding-top: 10px;
+    }
+
+    /* Sticky Bottom App Tab Bar */
+    .bottom-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 300;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background: rgba(15, 23, 42, 0.96);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid #334155;
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    }
+
+    .bottom-nav-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        padding: 6px 4px;
+        border-radius: 10px;
+        color: #94a3b8;
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 600;
+        transition: color 0.15s ease, background 0.15s ease;
+    }
+
+    .bnav-icon {
+        font-size: 18px;
+        line-height: 1.1;
+    }
+
+    .bottom-nav-item.active {
+        color: #c4b5fd;
+        background: rgba(139, 92, 246, 0.16);
+    }
+
+    /* Lesson pages on mobile: slightly tighter navbar */
+    .lesson-jump-wrap {
+        margin-bottom: 12px;
+    }
+
+    .lesson-jump-select {
+        font-size: 13.5px;
+        padding: 9px 12px;
+    }
+}
+
+
+/* =================================
+   VISUAL BITE-SIZED LESSON BOXES
+================================= */
+
+.lesson-idea {
+    background: rgba(139, 92, 246, 0.14);
+    border-left: 4px solid #8b5cf6;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    color: #e2e8f0;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.output-box {
+    background: #0b1120;
+    border: 1px dashed #334155;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin: -10px 0 18px;
+}
+
+.output-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #4ade80;
+    background: rgba(34, 197, 94, 0.14);
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.output-box pre {
+    margin: 0 !important;
+    padding: 4px 0 0 !important;
+    border: none !important;
+    background: transparent !important;
+    color: #4ade80 !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+}
+
+.tip-box {
+    background: rgba(34, 197, 94, 0.1);
+    border-left: 4px solid #22c55e;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin: 18px 0;
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.tip-box strong {
+    color: #86efac;
+}
+
+.warn-box {
+    background: rgba(245, 158, 11, 0.1);
+    border-left: 4px solid #f59e0b;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin: 18px 0;
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.warn-box strong {
+    color: #fcd34d;
+}
+
+.try-box {
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 22px;
+    color: #e2e8f0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.try-box a {
+    margin: 8px 0 0 !important;
+    color: #93c5fd !important;
+}
+
+.lesson-card pre + .output-box {
+    margin-top: -10px;
+}
+
+/* Keep Copy button off OUTPUT boxes! */
+.output-box .code-block {
+    margin: 0;
+}
+
+.output-box .copy-code-btn {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .lesson-idea,
+    .tip-box,
+    .warn-box,
+    .try-box {
+        font-size: 14px;
+        padding: 12px 13px;
+    }
+
+    .output-box pre {
+        font-size: 13px !important;
+    }
+}

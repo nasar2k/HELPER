@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 19: File Handling (FILE *)</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson19Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 19 / 20</span>
+        <h2>File Handling (FILE *)</h2>
+        <p>Save your data permanently — even after the program closes!</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea"><strong>3 easy steps:</strong> Open (<code>fopen</code>) → Write/Read (<code>fprintf</code> / <code>fscanf</code>) → Close (<code>fclose</code>)!</div>
+            <h3>1. Write to a File</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    FILE *f = fopen("note.txt", "w");
+    if (f != NULL) {
+        fprintf(f, "Hello File!");
+        fclose(f);
+    }
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>(Creates note.txt with "Hello File!")</pre></div>
+            <h3>2. 3 main modes</h3>
+            <ul class="lesson-list">
+                <li><code>"r"</code> → <strong>Read</strong> existing file</li>
+                <li><code>"w"</code> → <strong>Write</strong> (creates/overwrites)</li>
+                <li><code>"a"</code> → <strong>Append</strong> (adds at the end)</li>
+            </ul>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Change mode to <code>"a"</code> and run twice to see text appended on a file.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 19 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson18.html" class="primary-button">← Previous Level</a>
+            <a href="lesson20.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

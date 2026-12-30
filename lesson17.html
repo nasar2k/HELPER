@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 17: Strings</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson17Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 17 / 20</span>
+        <h2>Strings</h2>
+        <p>Words in C are simply char arrays ending with \0!</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea">A <strong>string</strong> is a chain of letters ending with an invisible stop symbol: <strong><code>'\0'</code></strong>.</div>
+            <h3>1. String Example + Length</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+    char name[] = "Helper";
+    printf("Hi %s!\n", name);
+    printf("Length: %lu", strlen(name));
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Hi Helper!
+Length: 6</pre></div>
+            <h3>2. Top 3 functions (<string.h>)</h3>
+            <ul class="lesson-list">
+                <li><code>strlen(s)</code> → length of string</li>
+                <li><code>strcpy(dest, src)</code> → copy string</li>
+                <li><code>strcmp(a, b)</code> → returns <code>0</code> if equal!</li>
+            </ul>
+            <div class="tip-box"><strong>💡 Input with spaces:</strong> Use <code>fgets(name, 50, stdin);</code> to read a full name with spaces!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Read a user's name and print <code>Welcome, [name]!</code> plus its length.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 17 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson16.html" class="primary-button">← Previous Level</a>
+            <a href="lesson18.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

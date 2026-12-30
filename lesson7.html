@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helper - Level 07: Functions</title>
+    <title>Helper - Level 07: switch &amp; Ternary</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -17,56 +17,56 @@
 <body data-lesson-key="lesson7Completed">
     <nav class="navbar">
         <a href="index.html" class="logo">Helper.</a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#roadmap">Roadmap</a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
     </nav>
+
     <section class="first-lesson">
-        <span class="lesson-label">LEVEL 07</span>
-        <h2>Functions</h2>
-        <p>Break a program into smaller reusable blocks called functions.</p>
+        <span class="lesson-label">LEVEL 07 / 20</span>
+        <h2>switch &amp; Ternary</h2>
+        <p>Write cleaner checks when picking from fixed options.</p>
+
         <div class="lesson-card">
-            <h3>1. What is a function?</h3>
-<p>A function is a named block of code that performs a task. It helps make programs easier to read, test, and reuse.</p>
-<pre><code>void greet() {
-    printf("Hello from a function!\n");
-}
+            <div class="lesson-idea">Use <strong><code>switch</code></strong> like a TV remote (1, 2, 3...) and <strong>ternary <code>? :</code></strong> for a 1-line if-else!</div>
+            <h3>1. switch Example</h3>
+            <pre><code>#include &lt;stdio.h&gt;
 
 int main() {
-    greet();
+    int day = 2;
+    switch (day) {
+        case 1: printf("Mon"); break;
+        case 2: printf("Tue"); break;
+        default: printf("Other");
+    }
     return 0;
-}</code></pre><h3>2. Parameters</h3>
-<p>Parameters allow you to send information into a function.</p>
-<pre><code>void greetUser(char name[]) {
-    printf("Hello, %s!\n", name);
-}
-
-int main() {
-    greetUser("Sam");
-    return 0;
-}</code></pre><h3>3. Return values</h3>
-<p>A function can send a result back using return. The return type should match the value.</p>
-<pre><code>int add(int a, int b) {
-    return a + b;
-}
-
-int main() {
-    int result = add(4, 6);
-    printf("%d\n", result);
-    return 0;
-}</code></pre>
-            <h3>Practice Challenge 🎯</h3>
-            <p>Create a function named square that accepts an integer and returns its square. Call it from main() and print the result.</p>
-            <a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open the free online C compiler →</a>
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Tue</pre></div>
+            <h3>2. 1-Line Ternary Trick</h3>
+            <pre><code>int age = 20;
+age &gt;= 18 ? printf("Adult") : printf("Minor");</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>Adult</pre></div>
+            <div class="tip-box"><strong>💡 Easy Tip:</strong> Always add <strong><code>break;</code></strong> after each <code>case</code>, or C keeps running the next case too!</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Use <code>switch</code> to print day names for numbers <code>1</code> to <code>7</code>.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
         </div>
+
         <div class="quiz-card" id="quiz-container">
-            <h3>Quick Knowledge Check 🧠</h3>
+            <h3>Quick Check 🧠</h3>
         </div>
+
         <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 07 as Complete ✓</button>
         <p id="completion-message" aria-live="polite"></p>
+
         <div class="lesson-actions">
             <a href="lesson6.html" class="primary-button">← Previous Level</a>
             <a href="lesson8.html" class="primary-button">Next Level →</a>
         </div>
     </section>
+
     <script src="script.js"></script>
 </body>
 </html>

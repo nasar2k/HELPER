@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper - Level 15: Arrays (1D)</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Helper">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-key="lesson15Completed">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Helper.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#roadmap">Roadmap</a>
+        </div>
+    </nav>
+
+    <section class="first-lesson">
+        <span class="lesson-label">LEVEL 15 / 20</span>
+        <h2>Arrays (1D)</h2>
+        <p>Like a row of numbered lockers — starting from 0!</p>
+
+        <div class="lesson-card">
+            <div class="lesson-idea">Instead of <code>m1, m2, m3, m4, m5</code>, put all 5 marks in <strong>one array: <code>int marks[5]</code></strong>!</div>
+            <h3>1. Loop Through an Array</h3>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int marks[3] = {80, 90, 95};
+
+    for (int i = 0; i &lt; 3; i++) {
+        printf("%d ", marks[i]);
+    }
+    return 0;
+}</code></pre>
+            <div class="output-box"><span class="output-label">OUTPUT</span><pre>80 90 95</pre></div>
+            <div class="warn-box"><strong>⚠️ #1 Rule:</strong> C starts counting at <strong>0</strong>! For <code>marks[3]</code>, valid indexes are <code>0, 1, 2</code> (NOT <code>3</code>).</div>
+            <div class="try-box">
+                <strong>🎯 Try It (30 sec):</strong> Store 5 numbers in an array and print their <strong>total sum</strong> using a loop.
+                <br><a href="https://www.programiz.com/c-programming/online-compiler/" target="_blank" rel="noopener noreferrer">Open Free Online Compiler →</a>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <h3>Quick Check 🧠</h3>
+        </div>
+
+        <button class="complete-button" id="complete-button" type="button" onclick="completeLesson()">Mark Level 15 as Complete ✓</button>
+        <p id="completion-message" aria-live="polite"></p>
+
+        <div class="lesson-actions">
+            <a href="lesson14.html" class="primary-button">← Previous Level</a>
+            <a href="lesson16.html" class="primary-button">Next Level →</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
